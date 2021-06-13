@@ -1,1 +1,1 @@
-Welcome to the InnovativeItemsDOCS wiki!
+Welcome to the Innovative Items plugin documentation, if you have any improvements you would like to make to the docs or do not understand something and would like assistance, feel free to friend my discord @BoBoBalloon#5336
