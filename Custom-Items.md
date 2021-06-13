@@ -5,7 +5,7 @@ blood-blade:
   material: 'DIAMOND_SWORD'
 ```
 
-This will create a custom item by the name of *blood-blade* with the material value of a *diamond sword*
+This will create a custom item by the name of *blood-blade* with the material value of a *diamond sword*, a list of all valid materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)
 
 But this is not all you can do, you can also make a display name and lore to make your item look pretty:
 
