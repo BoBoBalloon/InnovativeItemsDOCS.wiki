@@ -1,0 +1,31 @@
+# Intro
+
+Abilities are powerful tools, but depending on what you as a server owner are looking for, some options may be better than others. Because of this, all abilities must have a *trigger* field, without it, the ability will fail to load. Triggers tell the interpreter what event in the game it should listen for to fire the ability and feed in the corresponding information so the keywords can use the provided info.
+
+# Example
+
+Provided below is an example of an ability with the trigger of *right click*:
+
+```
+test-ability:
+  trigger: 'right-click'
+  keywords:
+    - 'damage(?player, 1)'
+```
+
+To elaborate, this ability named *test-ability* would only fire when the player would right click the air with this item in their hand or off-hand. Once it fires, it would damage the player for half a heart.
+
+# List of Valid Triggers
+
+Below will be a list of all valid triggers that you may reference while writing new abilities.
+
+(Remember, this is an incomplete list and triggers can be removed and added at any time)
+
+| Trigger | Description | Valid Targeters |
+| --- | --- | --- |
+| right-click | When the player right clicks air | ?player |
+| left-click | When the player left clicks air | ?player |
+| right-click-block | When the player right clicks a block | ?player ?block |
+| damage-dealt | When the player deals damage | ?player ?entity |
+| damage-taken | When the player takes damage from an entity | ?player ?entity |
+| item-consume | When the player eats an item (like an apple or potion) | ?player |
