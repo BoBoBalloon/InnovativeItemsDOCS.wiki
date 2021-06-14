@@ -18,7 +18,7 @@ If you make a mistake, it is possible that the interpreter will catch your mista
 
 # List of Valid Targeters
 
-Below will be a list of all valid targeters that you may reference while writing new abilities:
+Below will be a list of all valid targeters that you may reference while writing new abilities.
 
 (Remember, this is an incomplete list and targeters can be removed and added at any time)
 
