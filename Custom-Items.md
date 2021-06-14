@@ -20,7 +20,7 @@ But this is not all you can do, you can also make a display name and lore to mak
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   lore:
   - ''
   - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
@@ -38,7 +38,7 @@ On top of that there is also support for enchantments, let's say we wanted to gi
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   lore:
   - ''
   - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
@@ -56,7 +56,7 @@ Another field that this plugin supports is item flags, item flags can be used to
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   lore:
   - ''
   - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
@@ -77,7 +77,7 @@ Another feature provided by this plugin is support for attributes, attributes ca
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   lore:
   - ''
   - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
@@ -104,7 +104,7 @@ On top of that there is also support for custom model data in case you have your
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   custom-model-data: 987 #LOOK HERE!!!
   lore:
   - ''
@@ -132,7 +132,7 @@ Additionally, we also provide support for making items unbreakable, an example c
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   custom-model-data: 987
   unbreakable: true #LOOK HERE!!!
   lore:
@@ -161,7 +161,7 @@ Last but not least, we also provide support for linking custom abilities written
 ```
 blood-blade:
   material: 'DIAMOND_SWORD'
-  display-name: '&r&4&lBlood Blade'
+  display-name: '&4&lBlood Blade'
   ability: 'lifesteal' #LOOK HERE!!!
   custom-model-data: 987
   unbreakable: true
