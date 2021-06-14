@@ -1,4 +1,4 @@
-- [Home](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki)
+- [Overview](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki)
 
 - [Custom Items](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items)
   - [Advanced Guide](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced)
