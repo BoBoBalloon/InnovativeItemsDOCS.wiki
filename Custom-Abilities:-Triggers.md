@@ -26,6 +26,7 @@ Below will be a list of all valid triggers that you may reference while writing 
 | right-click | When the player right clicks air | ?player |
 | left-click | When the player left clicks air | ?player |
 | right-click-block | When the player right clicks a block | ?player ?block |
+| left-click-block | When the player left clicks a block | ?player ?block |
 | damage-dealt | When the player deals damage | ?player ?entity |
 | damage-taken | When the player takes damage from an entity | ?player ?entity |
 | item-consume | When the player eats an item (like an apple or potion) | ?player |
