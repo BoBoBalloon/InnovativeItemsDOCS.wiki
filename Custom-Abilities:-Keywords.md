@@ -18,7 +18,7 @@ Keywords are structured so that the name of the keyword is first, after that par
 
 Below will be a list of all built in keywords that you may reference while writing new abilities.
 
-If a keyword can take more than one targeter inside of an argument, they will be separated by "*|*".
+If a keyword can take more than one targeter inside of an argument, they will be separated by "|".
 
 (Remember, this is an incomplete list and keywords can be removed and added at any time)
 
