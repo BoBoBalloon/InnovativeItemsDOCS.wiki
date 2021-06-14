@@ -1,0 +1,30 @@
+# Intro
+
+Abilities give server owners an immense amount of control over their custom items and allows them to bring their ideas to life. But, abilities need to get code from somewhere, and that's where keyword come in. Keywords are developed and registered by Java developers (via the developer API) and once registered can be used by anyone (regardless of Java expertise) to customize and innovate.
+
+If you don't know Java and can't take advantage of the developer API that's fine, because there are a lot of keywords built into the plugin.
+
+# Example
+
+An example of a keyword named *test* without any arguments is provided below:
+
+```
+- 'test()'
+```
+
+Keywords are structured so that the name of the keyword is first, after that parentheses, inside of said parentheses contains all the arguments with commas separating each one. If you do not follow this syntax the keyword will fail to load and you will be notified with a warning in console.
+
+# List of Valid Keywords
+
+Below will be a list of all built in keywords that you may reference while writing new abilities.
+
+If a keyword can take more than one targeter inside of an argument, they will be separated by "*|*".
+
+(Remember, this is an incomplete list and keywords can be removed and added at any time)
+
+| Keyword | Description | Arguments | Example |
+| --- | --- | --- | --- |
+| damage | Damages the targeted entity by a set amount | ?player\|?entity {amount of damage} | - 'damage(?player, 5)' |
+| heal | Heals the targeted entity by a set amount | ?player\|?entity {amount of healing} | - 'heal(?player, 5)' |
+| message | Damages the targeted entity by a set amount | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'message(?player, &e&lHello World!)' |
+| particle | Fires a particle at the targeted location | ?player\|?entity\|?block {[name of particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html#enum.constant.detail)} {amount of particles} {x offset} {y offset} {z offset} | - 'particle(?player, FLAME, 10, 0, 0, 0)' |
