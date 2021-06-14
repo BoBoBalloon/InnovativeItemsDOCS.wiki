@@ -24,7 +24,9 @@ If a keyword can take more than one targeter inside of an argument, they will be
 
 | Keyword | Description | Arguments | Example |
 | --- | --- | --- | --- |
+| delay | Delays the rest of unexecuted keywords by a set amount | {delay in ticks} | - 'delay(20)' |
 | damage | Damages the targeted entity by a set amount | ?player\|?entity {amount of damage} | - 'damage(?player, 5)' |
 | heal | Heals the targeted entity by a set amount | ?player\|?entity {amount of healing} | - 'heal(?player, 5)' |
-| message | Damages the targeted entity by a set amount | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'message(?player, &e&lHello World!)' |
+| message | Sends a chat message to a target entity | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'message(?player, &e&lHello World!)' |
 | particle | Fires a particle at the targeted location | ?player\|?entity\|?block {[name of particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html#enum.constant.detail)} {amount of particles} {x offset} {y offset} {z offset} | - 'particle(?player, FLAME, 10, 0, 0, 0)' |
+| effect | Gives an entity a potion effect | ?player\|?entity {[name of effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)} {duration in ticks} {level} | - 'effect(?player, SLOW, 100, 2)' |
