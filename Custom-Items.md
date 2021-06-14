@@ -187,3 +187,5 @@ The example above would link the ability by the name of *lifesteal* to the blood
 # Final Thoughts
 
 Keep in mind, not all these values are required, the only required value is the material field and the name field, as long as those are present, the item will load.
+
+If you feel like you have a pretty good understanding of how generic items are loaded, maybe take a peak that the [advanced section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced).
