@@ -7,3 +7,9 @@
   - [Keywords](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Keywords) 
   - [Targeters](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Targeters)
   - [Triggers](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Triggers)
+
+- [Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector)
+
+- [Debug Level](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Debug-Level)
+
+- [Developer API](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API)
