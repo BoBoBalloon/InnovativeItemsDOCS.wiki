@@ -4,7 +4,7 @@ In this section we will go over the components that make up an ability and provi
 
 # Overview
 
-Abilities are by far the most complex part of the plugin. This is because they are so customizable. Abilities can be broken down into two sections: keywords and trigger. The trigger is the event in game that causes the ability to fire when an item with the ability is used or involved. The keywords are all the keywords section is used to give the ability meaning and function. Keywords are made in Java by a developer using the developer API or built into the plugin for anyone to use. An example of an ability is provided below:
+Abilities are by far the most complex part of the plugin. This is because they are so customizable. Abilities can be broken down into two sections: keywords and trigger. The trigger is the event in game that causes the ability to fire when an item with the ability is used or involved. The keywords section are all the keywords used to give the ability meaning and function. Keywords are made in Java by a developer using the developer API or built into the plugin for anyone to use. An example of an ability is provided below:
 
 ```
 test-ability:
