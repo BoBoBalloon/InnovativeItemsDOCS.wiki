@@ -23,8 +23,8 @@ Below will be a list of all valid triggers that you may reference while writing 
 
 | Trigger | Description | Valid Targeters |
 | --- | --- | --- |
-| right-click | When the player right clicks air | ?player |
-| left-click | When the player left clicks air | ?player |
+| right-click | When the player right clicks anything | ?player |
+| left-click | When the player left clicks anything | ?player |
 | right-click-block | When the player right clicks a block | ?player ?block |
 | left-click-block | When the player left clicks a block | ?player ?block |
 | damage-dealt | When the player deals damage | ?player ?entity |
