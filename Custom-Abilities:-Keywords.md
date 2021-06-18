@@ -26,6 +26,7 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | --- | --- | --- | --- |
 | delay | Delays the rest of unexecuted keywords by a set amount | {delay in ticks} | - 'delay(20)' |
 | ability | Executes another ability *with the same trigger* | {ability name} | - 'ability(test-ability)' |
+| command | Executes a command from console (replaces player targeter with player name) | {command} | - 'command(kill ?player)' |
 | damage | Damages the targeted entity by a set amount | ?player\|?entity {amount of damage} | - 'damage(?player, 5)' |
 | heal | Heals the targeted entity by a set amount | ?player\|?entity {amount of healing} | - 'heal(?player, 5)' |
 | message | Sends a chat message to a target entity | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'message(?player, &e&lHello World!)' |
