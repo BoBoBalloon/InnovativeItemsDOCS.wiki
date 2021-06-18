@@ -37,7 +37,7 @@ garbage-collector:
   should-delete: true #if true, when a custom item is not present in the cache, the garbage collector will delete the item
 ```
 
-You can make sure that the garbage collector reads these options by either reloading the plugin or restarting the server.
+You can make sure that the garbage collector reads these options by either the innovative items reload command or restarting the server.
 
 # Final Thoughts
 
