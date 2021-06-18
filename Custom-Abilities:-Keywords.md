@@ -33,6 +33,7 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | damagepercent | Damages the targeted entity by a percent of their max health | ?player\|?entity {percent} | - 'damagepercent(?player, 75)' |
 | healpercent | Heals the targeted entity by a percent of their max health | ?player\|?entity {percent} | - 'healpercent(?player, 25)' |
 | sethealth | Sets the health of targeted entity by a set amount | ?player\|?entity {amount} | - 'sethealth(?player, 6)' |
+| feed | Adds to the hunger level of targeted entity by a set amount | ?player\|?entity {amount} | - 'feed(?player, 10)' |
 | message | Sends a chat message to a target entity | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'message(?player, &e&lHello World!)' |
 | particle | Fires a particle at the targeted location | ?player\|?entity\|?block {[name of particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html#enum.constant.detail)} {amount of particles} {x offset} {y offset} {z offset} | - 'particle(?player, FLAME, 10, 0, 0, 0)' |
 | effect | Gives an entity a potion effect | ?player\|?entity {[name of effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)} {duration in ticks} {level} | - 'effect(?player, SLOW, 100, 2)' |
