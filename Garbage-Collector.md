@@ -24,11 +24,18 @@ Because of this, items are not constantly checked, which would eat up valuable s
 
 This is a powerful system, but because of that, it could also lead to issues. For example, if you as a server owner are testing new updates for items, or balancing by removing an item, but you don't want the garbage collector to remove the item yet since you are unsure this change will be permanent. Because of this the garbage collector has options that you as a server owner can set to fit your needs.
 
-To access these options, please go into the plugin root folder and go into the file named "config.yml", this is the main config file with many general options for the plugin. Once you are there, look for the section named "garbage-collector". Once you have found it, there should be two options: *should-update* and *should-delete*. 
+To access these options, please go into the plugin root folder and go into the file named "config.yml", this is the main config file with many general options for the plugin. Once you are there, look for the section named "garbage-collector". Once you have found it, there should be two options: *should-update* and *should-delete*.
 
 The *should-update* option will make sure that if the garbage collector encounters a custom item, it will compare it with the current version of the item and if it does not match it will update it. If this option is set to false, this check will not occur. 
 
 The *should-delete* option will make sure that if the garbage collector encounters a custom item it cannot recognize, it will delete the item, no questions asked. If this option is set to false, this check will not occur.
+
+```
+#The garbage collector will update items in inventories so they match updates in the configs#
+garbage-collector:
+  should-update: true #if true, when a custom item does not match the values in the config, will update the item to match config
+  should-delete: true #if true, when a custom item is not present in the cache, the garbage collector will delete the item
+```
 
 You can make sure that the garbage collector reads these options by either reloading the plugin or restarting the server.
 
