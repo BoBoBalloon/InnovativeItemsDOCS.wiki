@@ -1,10 +1,10 @@
 # Intro
 
-In this section we will talk about how to build custom items for the Innovative Items plugin! 
+In this section, you will learn how to build custom items for the Innovative Items plugin. 
 
 # Name & Material
 
-Now let's get started, all items must have a name and a material, without them, the item will fail to load. An example is provided here:
+Now let's get started.  All items must have a name and a material, without them, the item will fail to load. An example is provided below:
 
 ```
 blood-blade:
@@ -47,11 +47,11 @@ blood-blade:
     DAMAGE_ALL: 150
 ```
 
-Now under the *enchantments* field you can see I put "DAMAGE_ALL", instead of sharpness, this is because the internal names for enchantments don't match their display names. A list of all enchantments and their internal names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
+Now under the *enchantments* field, "DAMAGE_ALL" is listed, instead of sharpness.  This is because the internal names for enchantments doesn't match their display names. A list of all enchantments and their internal names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
 
 # Item Flags
 
-Another field that this plugin supports is item flags, item flags can be used to hide enchantment displays, hide leather armor dye, and much more, they just make items look a lot more appealing. For example, if we wanted to hide the "Sharpness 150" text in the item lore and hide attributes from the item lore (we talk about attributes later), we could do this:
+Another field that this plugin supports is item flags. Item flags can be used to hide enchantment displays, hide leather armor dye, and much more. They make items look a lot more appealing. For example, if we wanted to hide the "Sharpness 150" text in the item lore and hide attributes from the item lore (attributes will be discussed later), we could do this:
 
 ```
 blood-blade:
@@ -72,7 +72,7 @@ A list of all valid item flags and their usage can be found [here](https://hub.s
 
 # Attributes
 
-Another feature provided by this plugin is support for attributes, attributes can be used to change and set basic values for this item and the player using it. This plugin handles attributes in an interesting way, this is because buffs (or debuffs) given by attributes are on an equipment slot basis, meaning it would have a different effect when held in your main hand slot vs. your chestplate slot. This is useful if you want to make armor that buffs the users damage, but you don't want it to buff their damage when held in their hand. An example of attributes is provided below:
+Another feature provided by this plugin is support for attributes.  Attributes can be used to change and set basic values for this item and the player using it. This plugin handles attributes in an interesting way.  This is because buffs (or debuffs) given by attributes are on an equipment slot basis, which means it would have a different effect when held in your main hand slot vs. your chestplate slot. This is useful if you want to make armor that buffs the users damage but you don't want it to buff their damage when held in their hand. An example of attributes is provided below:
 
 ```
 blood-blade:
@@ -99,7 +99,7 @@ This example would make it so when a player was holding the blood blade in their
 
 # Custom Model Data
 
-On top of that there is also support for custom model data in case you have your players using a custom texture pack, an example can be found here:
+In addition, there is support for custom model data in case you have your players using a custom texture pack, an example can be found here:
 
 ```
 blood-blade:
@@ -156,7 +156,7 @@ The example above shows how to use the *unbreakable* field to make an item unbre
 
 # Ability
 
-Last but not least, we also provide support for linking custom abilities written by you, to be linked to the items you create, an example can be found here:
+Lastly, we provide support for linking custom abilities written by you, to be linked to the items you create, an example can be found here:
 
 ```
 blood-blade:
@@ -186,6 +186,6 @@ The example above would link the ability by the name of *lifesteal* to the blood
 
 # Final Thoughts
 
-Keep in mind, not all these values are required, the only required value is the material field and the name field, as long as those are present, the item will load.
+Keep in mind not all these values are required.  The only required value is the material field and the name field, as long as those are present, the item will load.
 
 If you feel like you have a pretty good understanding of how generic items are loaded, maybe take a peak that the [advanced section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced).
