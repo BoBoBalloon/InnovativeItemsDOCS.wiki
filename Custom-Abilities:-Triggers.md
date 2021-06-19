@@ -17,7 +17,7 @@ To elaborate, this ability named *test-ability* would only fire when the player 
 
 # List of Valid Triggers
 
-Below will be a list of all valid triggers that you may reference while writing new abilities.
+Below is a list of all valid triggers that you may reference while writing new abilities:
 
 (Remember, this is an incomplete list and triggers can be removed and added at any time)
 
