@@ -1,6 +1,6 @@
 # Intro
 
-Targeters are a vital component of keywords. They allow you to enter a placeholder value that changes base on the context of the ability being fired. For example, when you want to use the *damage* keyword to damage a player, the amount of damage stays the same, but the targeted player changes base on the context of the execution.
+Targeters are a vital component of keywords. They allow you to enter a placeholder value that changes based on the context of the ability being fired. For example, when you want to use the *damage* keyword to damage a player, the amount of damage stays the same but the targeted player changes based on the context of the execution.
 
 Please keep in mind that **every targeter must start with a "*?*"**, that is how the interpreter recognises targeters.
 
@@ -18,7 +18,7 @@ If you make a mistake, it is possible that the interpreter will catch your mista
 
 # List of Valid Targeters
 
-Below will be a list of all valid targeters that you may reference while writing new abilities.
+Below is a list of all valid targeters that you may reference while writing new abilities:
 
 (Remember, this is an incomplete list and targeters can be removed and added at any time)
 
