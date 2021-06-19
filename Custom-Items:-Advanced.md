@@ -6,7 +6,7 @@ Now, let's get started. As stated in the previous section, our custom item syste
 
 # Player Skulls
 
-Unlike normal items, player skulls have the extra option of setting their texture to match other players. Because of this, Innovative Items provides extra support. Let's say we wanted a player skull item that had Pewdiepie's skin, that would be possible if we did this:
+Unlike normal items, player skulls has the extra option of setting their texture to match other players. Because of this, Innovative Items provides extra support. Let's say you wanted a player skull item that had Pewdiepie's skin, that would be possible if we did this:
 
 ```
 test-skull:
@@ -19,7 +19,7 @@ Please remember that this option only works when the material field is set to *P
 
 # Leather Armor
 
-Just like player skulls, leather armor have extra options that normal items don't, and that's what color to dye them. Leather armor dye can be set in one of two ways. One way is to provide the name of the color of which you wish to dye the armor, but that doesn't give you much control. The second option is to provide a [RGB](https://en.wikipedia.org/wiki/RGB_color_model) value that is separated by commas(,). If both options are present, the plugin will prioritize the RGB value and ignore the name of the color. An example of each is provided here:
+Just like player skulls, leather armor has extra options that normal items don't and that's what color to dye them. Leather armor dye can be set in one of two ways. One way is to provide the name of the color of which you wish to dye the armor, but that doesn't give you much control. The second option is to provide a [RGB](https://en.wikipedia.org/wiki/RGB_color_model) value that is separated by commas(,). If both options are present, the plugin will prioritize the RGB value and ignore the name of the color. An example of each is provided here:
 
 ```
 test-leather-armor:
@@ -60,4 +60,4 @@ That would mean that you want the Jump Boost effect, and for it to last five sec
 
 # Final Thoughts
 
-With all of this said, you can see just how powerful the plugin really is. With Innovative Items, there is very little you can't do!
+With all of this said, you can see how powerful the plugin is. With Innovative Items, there is very little you can't do!
