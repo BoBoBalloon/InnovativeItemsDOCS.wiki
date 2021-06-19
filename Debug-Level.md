@@ -1,6 +1,6 @@
 # Intro
 
-It's in the nature of any customizable plugin that things will go wrong, whether it be from a bug or a configuration syntax mishap.  Because of this, it is important to be able to detect bugs and find out what's going on behind a plugin. This is where debug levels come in. Debug levels as a whole are just to assist what type of debug messages are sent in console and what debug messages are ignored. For example, you as a server owner don't care about every little thing the plugin is doing. You don't want your console getting flooded with information you don't care about. To combat this, you can lower the debug level. The lower the debug level, the less information you are given in console.
+It's in the nature of any customizable plugin that things will go wrong, whether it be from a bug or a configuration syntax mishap.  Because of this, it is important to be able to detect bugs and find out what's going on behind a plugin. This is where debug levels come in. Debug levels as a whole are to assist what type of debug messages are sent in console and what debug messages are ignored. For example, you as a server owner don't care about every little thing the plugin is doing. You don't want your console getting flooded with information you don't care about. To combat this, you can lower the debug level. The lower the debug level, the less information you are given in console.
 
 # Debug Levels
 
@@ -30,4 +30,4 @@ The other way to change the debug level is to use the in game command "***innova
 
 # Final Thoughts
 
-When using this plugin, it is imperative you are able to see what errors are occurring behind the scenes to make sure you didn't make any mistakes in your configuration files. But sometimes the volume of debug messages in the console are excessive and in the way. To insure this doesn't occur, please remember the debug level feature and your ability to limit or increase how much information you are being given. 
+When using this plugin, it is imperative you are able to see what errors are occurring behind the scenes to make sure you didn't make any mistakes in your configuration files. But sometimes the volume of debug messages in the console are excessive and are in the way. To ensure this doesn't occur, please remember the debug level feature and your ability to limit or increase how much information you are being given. 
