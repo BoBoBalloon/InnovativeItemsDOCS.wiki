@@ -2,7 +2,7 @@
 
 (This section is for Java developers, if you do not know Java this section will not be useful)
 
-As shown throughout the rest of the wiki pages and documentation, this is customizable plugin, it allows those with zero Java experience to make their dreams a reality. But the functionality of the keywords used must come from somewhere? Well, this section of the documentation will go over the keyword manager system and how to create and register your own custom keywords.
+As shown throughout the rest of the wiki pages and documentation, this is customizable plugin, it allows those with zero Java experience to make their dreams a reality. But the functionality of the keywords used must come from somewhere. Well, this section of the documentation will go over the keyword manager system and how to create and register your own custom keywords.
 
 # Dependency
 
@@ -73,9 +73,9 @@ public class SuicideKeyword extends Keyword {
 
 # Make A New Keyword: Constructor
 
-Let's first talk about the constructor.  The keyword constructor has two arguments.  The first is a string.  The second is a boolean vararg.
+Let's first talk about the constructor. The keyword constructor has two arguments. The first is a string. The second is a boolean vararg.
 
-The string is the identifier of the keyword.  This is how it is identified in the configuration files and how it is retrieved from cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents the amount of arguments you want.  If you want two arguments, put two booleans in the vararg.  If that argument is supposed to take in a targeter, set the boolean to true, otherwise set it to false. Because you want this suicide keyword to have one argument, which is the target, all you want is one targeter, so you would do something like this:
+The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents the amount of arguments you want. If you want two arguments, put two booleans in the vararg.  If that argument is supposed to take in a targeter, set the boolean to true, otherwise set it to false. Because you want this suicide keyword to have one argument, which is the target, all you want is one targeter, so you would do something like this:
 
 ```
 public SuicideKeyword() {
@@ -85,7 +85,7 @@ public SuicideKeyword() {
 
 # Make A New Keyword: load() Method
 
-The load method is fired once every time a new keyword is initialized and put in the wrapper ActiveKeyword class. The ActiveKeyword class is used to cache the arguments of the keyword to make sure you don't have to go back to disk everytime you want to execute the keyword. The load method allows you to cache all of our arguments once so you can recycle them, because you are just using one targeter in this tutorial, the most you can parse is into a keyword targeter object, it would not be possible to go further at this point because the target can only be determined at runtime. So you would do something like this:
+The load method is fired once every time a new keyword is initialized and put in the wrapper ActiveKeyword class. The ActiveKeyword class is used to cache the arguments of the keyword to make sure you don't have to go back to disk everytime you want to execute the keyword. The load method allows you to cache all of our arguments once so you can recycle them, because we are just using one targeter in this tutorial, the most you can parse is the keyword targeter object. It would not be possible to go further at this point because the exact target can only be determined at runtime. So you would do something like this:
 
 ```
 @Override
@@ -116,7 +116,7 @@ Where I put the comment "debug here" you should print something to console to te
 
 # Make A New Keyword: call() Method
 
-The call method is where the magic happens.  This is the code that is executed when the keyword is fired. The call method has two arguments that are passed into it that you can use. The first is the list of arguments you returned in the load method.  It is the exact same list so you are able to cast to the proper objects since you know what you put inside of the list in the load method. The second is the runtime context.  This is all of the information about how the event was fired and all of the info you need is there. For the suicide keyword, it would look like this:
+The call method is where the magic happens. This is the code that is executed when the keyword is fired. The call method has two arguments that are passed into it that you can use. The first is the list of arguments you returned in the load method. It is the exact same list so you are able to cast to the proper objects since you know what you put inside of the list in the load method. The second is the runtime context. This is all of the information about how the event was fired and all of the info you need is there. For the suicide keyword, it would look like this:
 
 ```
 @Override
