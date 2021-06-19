@@ -1,12 +1,12 @@
 # Intro
 
-(This section is for Java developers, if you do not know Java this section is pretty useless)
+(This section is for Java developers, if you do not know Java this section will not be useful)
 
-As shown throughout the rest of the wiki pages and documentation, this is a pretty customizable plugin, it allows those with zero Java experience to make their dreams a reality. But the functionality of the keywords used must come from somewhere? Well, this section of the documentation will go over the keyword manager system and how to create and register your own custom keywords.
+As shown throughout the rest of the wiki pages and documentation, this is customizable plugin, it allows those with zero Java experience to make their dreams a reality. But the functionality of the keywords used must come from somewhere? Well, this section of the documentation will go over the keyword manager system and how to create and register your own custom keywords.
 
 # Dependency
 
-First, make a new plugin just as you would normally and add Innovative Items to your projects dependencies. If you were making your project in gradle you would add this to the dependencies section of your pom.xml:
+First, make a new plugin just as you normally would and add Innovative Items to your project's dependencies. If you were making your project in gradle you would add this to the dependencies section of your pom.xml:
 
 ```
 <dependency>
@@ -28,7 +28,7 @@ api-version: (minecraft version here)
 depend: [InnovativeItems]
 ```
 
-Once that is done you can begin the process of building a new keyword. For this example I am going to build a keyword that kills the provided target called suicide.
+Once that is done you can begin the process of building a new keyword. For this example, I will demonstrate below building a keyword that kills the provided target called suicide.
 
 # Make A New Keyword
 
@@ -73,7 +73,7 @@ public class SuicideKeyword extends Keyword {
 
 # Make A New Keyword: Constructor
 
-Let's first talk about the constructor, the keyword constructor has two arguments, the first is a string, the second, a boolean vararg.
+Let's first talk about the constructor.  The keyword constructor has two arguments.  The first is a string.  The second is a boolean vararg.
 
 The string is the identifier of the keyword, that is how it is identified in the configuration files and how it is retrieved from cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents the amount of arguments you want, if you want two arguments, put two booleans in the vararg. If that argument is suppose to take in a targeter, set the boolean to true, otherwise set it to false. Because I want this suicide keyword to have one argument, which is the target, all I want is one targeter, so I would do something like this:
 
