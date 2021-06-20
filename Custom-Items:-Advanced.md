@@ -15,6 +15,27 @@ test-skull:
     player-name: 'sub2pewdiepie12'
 ```
 
+But this leads to a problem, what if you don't care about the player, you just care about the skin, if the player you provided was to change their skin, the skull item would reflect that change. This is where the second option comes in. All skins in minecraft are rendered via Mojang's servers, they store all the skins. So if we were to reference the url of where Mojang is hosting the skin on the open internet, we could use that. This is where base64 comes in. Base64 is a type of encoding that converts bytes into raw text.
+
+The base64 for the current skin by pewdiepie is this:
+
+```
+ewogICJ0aW1lc3RhbXAiIDogMTYyNDE5NzM0NTIxNywKICAicHJvZmlsZUlkIiA6ICJjYTk3YWY3Y2I4MDY0MWVhOWY0MTZmYWFlMDk0OTE5MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdWIycGV3ZGllcGllMTIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjk2NmI2OTFiNjkzZjAxODNlZDhkODE2MDE0M2ViNzk1MWExYWRkNTA4NmMxMzY3ZjdmMDY3M2Y1MzBiMjA2IgogICAgfQogIH0KfQ==
+```
+
+You can put that into a base64 decoder [like this website here](https://www.base64decode.org/) to convert it back into a raw json file. You can use websites like [mineskin](https://mineskin.org/) to get the base64 encoded string for the skin you want.
+
+An example of a config using base64 for a player skull is provided below:
+
+```
+test-skull:
+  material: 'PLAYER_HEAD'
+  skull:
+    base64: 'ewogICJ0aW1lc3RhbXAiIDogMTYyNDE5NzM0NTIxNywKICAicHJvZmlsZUlkIiA6ICJjYTk3YWY3Y2I4MDY0MWVhOWY0MTZmYWFlMDk0OTE5MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdWIycGV3ZGllcGllMTIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjk2NmI2OTFiNjkzZjAxODNlZDhkODE2MDE0M2ViNzk1MWExYWRkNTA4NmMxMzY3ZjdmMDY3M2Y1MzBiMjA2IgogICAgfQogIH0KfQ=='
+```
+
+If you have both the *player-name* field and the *base64* field, the base64 field will be given the priority and the player-name field will be ignored.
+
 Please remember that this option only works when the material field is set to *PLAYER_HEAD*, if the material field is not set to that, the entire *skull* section will be ignored.
 
 # Leather Armor
