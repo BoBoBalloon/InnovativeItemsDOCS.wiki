@@ -22,9 +22,9 @@ blood-blade:
   material: 'DIAMOND_SWORD'
   display-name: '&4&lBlood Blade'
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
 ```
 
 As shown above you set the display name using the *display-name* field and set the item lore using the *lore* field
@@ -40,9 +40,9 @@ blood-blade:
   material: 'DIAMOND_SWORD'
   display-name: '&4&lBlood Blade'
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
   enchantments:
     DAMAGE_ALL: 150
 ```
@@ -58,9 +58,9 @@ blood-blade:
   material: 'DIAMOND_SWORD'
   display-name: '&4&lBlood Blade'
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
   enchantments:
     DAMAGE_ALL: 150
   flags:
@@ -79,9 +79,9 @@ blood-blade:
   material: 'DIAMOND_SWORD'
   display-name: '&4&lBlood Blade'
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
   enchantments:
     DAMAGE_ALL: 150
   flags:
@@ -107,9 +107,9 @@ blood-blade:
   display-name: '&4&lBlood Blade'
   custom-model-data: 987 #LOOK HERE!!!
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
   enchantments:
     DAMAGE_ALL: 150
   flags:
@@ -136,9 +136,9 @@ blood-blade:
   custom-model-data: 987
   unbreakable: true #LOOK HERE!!!
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
   enchantments:
     DAMAGE_ALL: 150
   flags:
@@ -166,9 +166,9 @@ blood-blade:
   custom-model-data: 987
   unbreakable: true
   lore:
-  - ''
-  - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
-  - '&7&oLegend says that it was from a paper cut'
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
   enchantments:
     DAMAGE_ALL: 150
   flags:
