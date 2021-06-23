@@ -6,7 +6,7 @@ As shown throughout the rest of the wiki pages and documentation, this is custom
 
 # Dependency
 
-First, make a new plugin just as you normally would and add Innovative Items to your project's dependencies. If you were making your project in gradle you would add this to the dependencies section of your pom.xml:
+First, make a new plugin just as you normally would and add Innovative Items to your project's dependencies. If you were making your project in maven you would add this to the dependencies section of your pom.xml:
 
 ```
 <dependency>
