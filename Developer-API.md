@@ -23,10 +23,12 @@ After that, add a hard depend to the Innovative Items plugin in the plugin.yml l
 ```
 name: (name of plugin here)
 version: (version of plugin here)
-main: (path to main class here)
+main: (full class name of main class here)
 api-version: (minecraft version here)
 depend: [InnovativeItems]
 ```
+
+If you are unsure what a full name of a class is, [click here](https://www.tutorialspoint.com/get-the-fully-qualified-name-of-a-class-in-java).
 
 Once that is done you can begin the process of building a new keyword. For this example, I will demonstrate below building a keyword that kills the provided target called suicide.
 
