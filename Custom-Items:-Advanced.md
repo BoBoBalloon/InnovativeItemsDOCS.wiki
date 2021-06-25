@@ -34,7 +34,7 @@ test-skull:
     base64: 'ewogICJ0aW1lc3RhbXAiIDogMTYyNDE5NzM0NTIxNywKICAicHJvZmlsZUlkIiA6ICJjYTk3YWY3Y2I4MDY0MWVhOWY0MTZmYWFlMDk0OTE5MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdWIycGV3ZGllcGllMTIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjk2NmI2OTFiNjkzZjAxODNlZDhkODE2MDE0M2ViNzk1MWExYWRkNTA4NmMxMzY3ZjdmMDY3M2Y1MzBiMjA2IgogICAgfQogIH0KfQ=='
 ```
 
-If you have both the *player-name* field and the *base64* field, the base64 field will be given the priority and the player-name field will be ignored.
+If you have both the *player-name* field and the *base64* field, the base64 field will be given priority and the player-name field will be ignored.
 
 Please remember that this option only works when the material field is set to *PLAYER_HEAD*, if the material field is not set to that, the entire *skull* section will be ignored.
 
