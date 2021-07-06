@@ -4,6 +4,8 @@
 
 As shown throughout the rest of the wiki pages and documentation, this is customizable plugin, it allows those with zero Java experience to make their dreams a reality. But the functionality of the keywords used must come from somewhere. Well, this section of the documentation will go over the keyword manager system and how to create and register your own custom keywords.
 
+Please keep in mind that this tutorial will go over some of the internals of the plugin and could change from update to update. I will try my best to update this page accordingly and to deprecate old internals for a few updates before they are completely removed.
+
 # Dependency
 
 First, make a new plugin just as you normally would and add Innovative Items to your project's dependencies. If you were making your project in maven you would add this to the dependencies section of your pom.xml:
