@@ -154,6 +154,36 @@ blood-blade:
 
 The example above shows how to use the *unbreakable* field to make an item unbreakable, if you want your item to not be unbreakable, there is no need to include this field as all items have this field set to false by default.
 
+# Placeable
+
+In minecraft, some items are capable of being placed on the ground as a block, but as a server owner, this function may be unwanted. Because of this, we provide support to prevent custom items being placed on the ground as a block.
+
+```
+blood-blade:
+  material: 'DIAMOND_SWORD'
+  display-name: '&4&lBlood Blade'
+  custom-model-data: 987
+  unbreakable: true
+  placeable: false #LOOK HERE!!!
+  lore:
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
+  enchantments:
+    DAMAGE_ALL: 150
+  flags:
+    - 'HIDE_ENCHANTS'
+    - 'HIDE_ATTRIBUTES'
+  attributes:
+    ALL:
+      GENERIC_MAX_HEALTH: 20
+    HAND:
+      GENERIC_MAX_HEALTH: 500
+      GENERIC_MOVEMENT_SPEED: 50
+```
+
+In this example with the blood-blade item, the placeable field would have no affect. This is because the material _DIAMOND_SWORD_ is not a block that can be placed on the ground. But if the material was _DIRT_, this would prevent it from being placed. This field is set to true by default.
+
 # Ability
 
 Lastly, we provide support for linking custom abilities written by you, to be linked to the items you create, an example can be found here:
@@ -165,6 +195,7 @@ blood-blade:
   ability: 'lifesteal' #LOOK HERE!!!
   custom-model-data: 987
   unbreakable: true
+  placeable: false
   lore:
     - ''
     - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
