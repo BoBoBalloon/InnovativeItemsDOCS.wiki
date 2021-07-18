@@ -12,4 +12,6 @@
 
 - [Debug Level](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Debug-Level)
 
+- [Update Checker](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Update-Checker)
+
 - [Developer API](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API)
