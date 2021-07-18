@@ -79,6 +79,76 @@ Just like the previously mentioned leather armor, you can set the color of potio
 
 That would mean that you want the Jump Boost effect, and for it to last five seconds, and for it to be level three. As shown in the config example, you can have as many of these effects as you want per potion.
 
+# Banners
+
+In minecraft, banners have the ability to have [custom patterns](https://minecraft.fandom.com/wiki/Banner_Pattern) assigned to them. We provide support for these custom patterns and an example is provided below:
+
+```
+test-banner:
+  material: 'WHITE_BANNER'
+  banner:
+    patterns:
+      - 'TRIANGLES_BOTTOM BLUE'
+      - 'MOJANG RED'
+```
+
+As shown above, under the banner section contains the patterns section. This patterns section contains all the patterns you want to apply to the banner and the color of the pattern. As shown in the provided example, you can have as many of these patterns as you like. An example individual pattern is provided below:
+
+```
+- 'MOJANG RED'
+```
+
+The example pattern above would translate to the pattern by the name of "MOJANG" with a color of "RED". They must be separated by a space. A list of all [valid patterns can be found here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html), while a list of all [valid colors can be found here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). If the material provided is not a banner, the entire banner section will be ignored.
+
+# Fireworks
+
+In minecraft, fireworks have a few extra options that other items do not. You can customize the particle effects when they explode, and you can customize the time it takes for them to explode. We add support for these options and an example is provided below:
+
+```
+test-firework:
+  material: 'FIREWORK_ROCKET'
+  firework:
+    flight-time: 40 #in ticks that are >= 1280 and <= 0
+    effects:
+      effect-one:
+        flicker: true
+        trail: true
+        type: 'CREEPER'
+        colors:
+          - 'RED'
+          - 'WHITE'
+          - 'BLUE'
+        fade-colors:
+          - 'LIGHT_BLUE'
+      effect-two:
+        flicker: true
+        trail: false
+        type: 'STAR'
+        colors:
+          - 'YELLOW'
+        fade-colors:
+          - 'BLACK'
+```
+
+If you would like to customize your firework, add the firework section to the item. After that you can use the "fight-time" field to customize the amount of time it takes for the firework rocket to explode. This time is in ticks and cannot be less than 0 and cannot be greater than 1280.
+
+If you would like to customize the effects that are displayed when the firework explodes you can use the "effects" section to make as many effects as you would like. A breakdown of a single effect is provided below:
+
+```
+effect-one:
+  flicker: true
+  trail: true
+  type: 'CREEPER'
+  colors:
+    - 'RED'
+    - 'WHITE'
+    - 'BLUE'
+  fade-colors:
+    - 'LIGHT_BLUE'
+```
+
+The name of this effect is "effect-one", this name does not matter and can be whatever you want. The "flicker" field determines whether you would like the effect to flicker. The "trail" field is similar to the "flicker" field, the "flicker" field determines if the effect will have a trail. The "type" field is the type of pattern the effect will appear as, a list of all [firework effect types can be found here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). The "colors" field are a list of colors you would like the firework to have when it explodes, a list of all [colors can be found here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html). The "fade-colors" field is similar to the "colors" field, the only difference is these are the colors shown when the original particle effects fade away.
+
 # Final Thoughts
 
 With all of this said, you can see how powerful the plugin is. With Innovative Items, there is very little you can't do!
