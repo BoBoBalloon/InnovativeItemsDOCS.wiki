@@ -101,12 +101,12 @@ public List<Object> load(KeywordContext context) {
     KeywordTargeter target = KeywordTargeter.getFromIdentifier(raw[0]);
         
     if (target == null) {
-        //debug here
+        InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
         return null;
     }
         
     if (target != KeywordTargeter.PLAYER && target != KeywordTargeter.ENTITY) {
-       //debug here
+       InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
        return null;
     }
         
@@ -116,7 +116,7 @@ public List<Object> load(KeywordContext context) {
 }
 ```
 
-Where I put the comment "debug here" you should print something to console to tell the configurator what they did wrong. The idea here is to parse the raw targeter used and to make sure it is either a player targeter or an entity one, we want these two because they both return living entities that can be killed. If we return null, the keyword will be skipped when the ability with it is fired.
+The idea here is to parse the raw targeter used and to make sure it is either a player targeter or an entity one, we want these two because they both return living entities that can be killed. If we return null, the keyword will be skipped when the ability with it is fired. When returning null or handling errors, it is suggested that you use the log methods provided in the "InnovativeItemsAPI" class to make sure that whoever is using the keyword understands their mistake.
 
 # Make A New Keyword: call() Method
 
@@ -138,7 +138,7 @@ protected void call(List<Object> arguments, RuntimeContext context) {
     }
 
     if (target == null) {
-        //debug here
+        InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid living entity currently present on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability! Are you sure the target and trigger are valid together?");
         return;
     }
 
@@ -193,7 +193,7 @@ public class SuicideKeyword extends Keyword {
         }
 
         if (target == null) {
-            //debug here
+            InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid living entity currently present on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability! Are you sure the target and trigger are valid together?");
             return;
         }
 
@@ -209,12 +209,12 @@ public class SuicideKeyword extends Keyword {
        KeywordTargeter target = KeywordTargeter.getFromIdentifier(raw[0]);
         
        if (target == null) {
-           //debug here
+           InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
            return null;
        }
         
        if (target != KeywordTargeter.PLAYER && target != KeywordTargeter.ENTITY) {
-          //debug here
+          InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
           return null;
        }
         
