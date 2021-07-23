@@ -53,19 +53,8 @@ public class SuicideKeyword extends Keyword {
     }
 
     @Override
-    protected void call(List<Object> arguments, RuntimeContext context) {
+    protected void call(ImmutableList<Object> arguments, RuntimeContext context) {
         
-    }
-
-    @Override
-    @Nullable
-    public List<Object> load(KeywordContext context) {
-        return null;
-    }
-
-    @Override
-    public ImmutableList<String> getValidTargeters() {
-        return ImmutableList.of();
     }
 
     @Override
@@ -77,54 +66,35 @@ public class SuicideKeyword extends Keyword {
 
 # Make A New Keyword: Constructor
 
-Let's first talk about the constructor. The keyword constructor has two arguments. The first is a string. The second is a boolean vararg.
+Let's first talk about the constructor. The keyword constructor has two arguments. The first is a string. The second is a "ExpectedArguments" vararg.
 
-The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents the amount of arguments you want. If you want two arguments, put two booleans in the vararg.  If that argument is supposed to take in a targeter, set the boolean to true, otherwise set it to false. Because you want this suicide keyword to have one argument, which is the target, all you want is one targeter, so you would do something like this:
+The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents all expected arguments to be provided in the configuration file. All arguments provided must implement the blank interface of "ExpectedArguments". Please do not make a new class that implements that interface as it will throw an error when the configuration files are interpreted. There are currently four classes that can be used in the constructor:
+
+```
+ExpectedTargeters: a class used to represent all the targeters that can be used in a given argument
+ExpectedValues: a class used to represent all primitive data types including strings that will be parsed from the provided string in the configuration file
+ExpectedManual: a functional interface used to allow any developer to parse the provided string in the configuration file to any object they like
+ExpectedManualSophisticated: a wrapper class to the aforementioned ExpectedManual interface that allows support for error messages if parsing failed
+```
+
+Please use these classes to instruct the interpreter how to parse the given strings to objects that will be provided to you in the call method that will be explained in detail later in this tutorial.
 
 ```
 public SuicideKeyword() {
-    super("suicide", true);
+    super("suicide", 
+         new ExpectedTargeters(KeywordTargeter.PLAYER, KeywordTargeter.ENTITY));
 }
 ```
 
-# Make A New Keyword: load() Method
-
-The load method is fired once every time a new keyword is initialized and put in the wrapper ActiveKeyword class. The ActiveKeyword class is used to cache the arguments of the keyword to make sure you don't have to go back to disk everytime you want to execute the keyword. The load method allows you to cache all of our arguments once so you can recycle them, because we are just using one targeter in this tutorial, the most you can parse is the keyword targeter object. It would not be possible to go further at this point because the exact target can only be determined at runtime. So you would do something like this:
-
-```
-@Override
-@Nullable
-public List<Object> load(KeywordContext context) {
-    String[] raw = context.getContext();
-    List<Object> args = new ArrayList<>();
-
-    KeywordTargeter target = KeywordTargeter.getFromIdentifier(raw[0]);
-        
-    if (target == null) {
-        InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
-        return null;
-    }
-        
-    if (target != KeywordTargeter.PLAYER && target != KeywordTargeter.ENTITY) {
-       InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
-       return null;
-    }
-        
-    args.add(target);
-        
-   return args;
-}
-```
-
-The idea here is to parse the raw targeter used and to make sure it is either a player targeter or an entity one, we want these two because they both return living entities that can be killed. If we return null, the keyword will be skipped when the ability with it is fired. When returning null or handling errors, it is suggested that you use the log methods provided in the "InnovativeItemsAPI" class to make sure that whoever is using the keyword understands their mistake.
+This constructor gives the keyword the identifier of "suicide" and gives it one arguments that must be a targeter and can only be a player or entity targeter, if another targeter like block is provided, it will throw an error before you code is ever executed, so don't worry about that.
 
 # Make A New Keyword: call() Method
 
-The call method is where the magic happens. This is the code that is executed when the keyword is fired. The call method has two arguments that are passed into it that you can use. The first is the list of arguments you returned in the load method. It is the exact same list so you are able to cast to the proper objects since you know what you put inside of the list in the load method. The second is the runtime context. This is all of the information about how the event was fired and all of the info you need is there. For the suicide keyword, it would look like this:
+The call method is where the magic happens. This is the code that is executed when the keyword is fired. The call method has two arguments that are passed into it that you can use. The first is the list of parsed arguments that were parsed based on the elements you provided in the constructor. Because you set all the values in the constructor, you know what data type each element is, meaning it is safe to cast. The second is the runtime context. This is all of the information about how the event was fired and all of the info you need is there. For the suicide keyword, it would look like this:
 
 ```
 @Override
-protected void call(List<Object> arguments, RuntimeContext context) {
+protected void call(ImmutableList<Object> arguments, RuntimeContext context) {
     KeywordTargeter rawTarget = (KeywordTargeter) arguments.get(0);
     LivingEntity target = null;
 
@@ -137,23 +107,7 @@ protected void call(List<Object> arguments, RuntimeContext context) {
        target = damageContext.getEntity();
     }
 
-    if (target == null) {
-        InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid living entity currently present on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability! Are you sure the target and trigger are valid together?");
-        return;
-    }
-
     target.setHealth(0);
-}
-```
-
-# Make A New Keyword: getValidTargeters() Method
-
-The getValidTargeters method returns an immutable list that contains the identifiers of all the targeters that can be used for this keyword. So because in the load and call method we accept the ?player and ?entity targeters, we do something like this:
-
-```
-@Override
-public ImmutableList<String> getValidTargeters() {
-    return ImmutableList.of("?player", "?entity");
 }
 ```
 
@@ -175,11 +129,12 @@ Now we have talked about all the parts of the keyword object you must implement,
 ```
 public class SuicideKeyword extends Keyword {
     public SuicideKeyword() {
-        super("suicide", true);
+        super("suicide", 
+             new ExpectedTargeters(KeywordTargeter.PLAYER, KeywordTargeter.ENTITY));
     }
 
     @Override
-    protected void call(List<Object> arguments, RuntimeContext context) {
+    protected void call(ImmutableList<Object> arguments, RuntimeContext context) {
         KeywordTargeter rawTarget = (KeywordTargeter) arguments.get(0);
         LivingEntity target = null;
 
@@ -192,40 +147,7 @@ public class SuicideKeyword extends Keyword {
            target = damageContext.getEntity();
         }
 
-        if (target == null) {
-            InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid living entity currently present on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability! Are you sure the target and trigger are valid together?");
-            return;
-        }
-
         target.setHealth(0);
-    }
-
-    @Override
-    @Nullable
-    public List<Object> load(KeywordContext context) {
-       String[] raw = context.getContext();
-       List<Object> args = new ArrayList<>();
-
-       KeywordTargeter target = KeywordTargeter.getFromIdentifier(raw[0]);
-        
-       if (target == null) {
-           InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
-           return null;
-       }
-        
-       if (target != KeywordTargeter.PLAYER && target != KeywordTargeter.ENTITY) {
-          InnovativeItemsAPI.log(LogUtil.Level.WARNING, "There is not a valid target entered on the " + this.getIdentifier() + " keyword on the " + context.getAbilityName() + " ability!");
-          return null;
-       }
-        
-       args.add(target);
-        
-       return args;
-    }
-
-    @Override
-    public ImmutableList<String> getValidTargeters() {
-        return ImmutableList.of("?player", "?entity");
     }
 
     @Override
