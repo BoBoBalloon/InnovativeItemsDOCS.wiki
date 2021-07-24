@@ -39,3 +39,6 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | message | Sends a chat message to a target entity | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'message(?player, &e&lHello World!)' |
 | particle | Fires a particle at the targeted location | ?player\|?entity\|?block {[name of particle](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html#enum.constant.detail)} {amount of particles} {x offset} {y offset} {z offset} | - 'particle(?player, FLAME, 10, 0, 0, 0)' |
 | effect | Gives an entity a potion effect | ?player\|?entity {[name of effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)} {duration in ticks} {level} | - 'effect(?player, SLOW, 100, 2)' |
+| playsound | Plays a sound to a player | ?player\|?entity {[sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)} {volume} {pitch} | - 'playsound(?player, BLOCK_COMPARATOR_CLICK, 1, 1)' |
+| giveitem | Gives a vanilla minecraft item to a player | ?player\|?entity {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} | - 'giveitem(?player, PLAYER_HEAD, 3)' |
+| givecustomitem | Gives an innovative custom item to a player | ?player\|?entity {item name} {amount} | - 'givecustomitem(?player, blood-blade, 1)' |
