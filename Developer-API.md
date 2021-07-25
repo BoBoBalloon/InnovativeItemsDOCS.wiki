@@ -68,13 +68,13 @@ public class SuicideKeyword extends Keyword {
 
 Let's first talk about the constructor. The keyword constructor has two arguments. The first is a string. The second is a "ExpectedArguments" vararg.
 
-The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents all expected arguments to be provided in the configuration file. All arguments provided must implement the blank interface of "ExpectedArguments". Please do not make a new class that implements that interface as it will throw an error when the configuration files are interpreted. There are currently four classes that can be used in the constructor:
+The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents all expected arguments to be provided in the configuration file. All arguments provided must implement the functional interface of "ExpectedArguments". There are currently four implemantations that can be used but it is possible to add your own implementations.
 
 ```
+ExpectedArguments: a functional interface used to allow any developer to parse the provided string in the configuration file to any object they like
 ExpectedTargeters: a class used to represent all the targeters that can be used in a given argument
 ExpectedValues: a class used to represent all primitive data types including strings that will be parsed from the provided string in the configuration file
-ExpectedManual: a functional interface used to allow any developer to parse the provided string in the configuration file to any object they like
-ExpectedManualSophisticated: a wrapper class to the aforementioned ExpectedManual interface that allows support for error messages if parsing failed
+ExpectedManual: a wrapper class to the aforementioned ExpectedManual interface that allows support for error messages if parsing failed
 ```
 
 Please use these classes to instruct the interpreter how to parse the given strings to objects that will be provided to you in the call method that will be explained in detail later in this tutorial.
