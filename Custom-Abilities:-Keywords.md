@@ -42,3 +42,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | playsound | Plays a sound to a player | ?player\|?entity {[sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)} {volume} {pitch} | - 'playsound(?player, BLOCK_COMPARATOR_CLICK, 1, 1)' |
 | giveitem | Gives a vanilla minecraft item to a player | ?player\|?entity {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} | - 'giveitem(?player, PLAYER_HEAD, 3)' |
 | givecustomitem | Gives an innovative custom item to a player | ?player\|?entity {item name} {amount} | - 'givecustomitem(?player, blood-blade, 1)' |
+| removehelditem | Removes a set amount of the item the target is holding | ?player\|?entity {amount} | - 'removehelditem(?player, 2)' |
+| gamemode | Sets the targets gamemode | ?player\|?entity {[gamemode](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html)} | - 'gamemode(?player, creative)' |
