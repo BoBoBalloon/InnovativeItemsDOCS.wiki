@@ -4,9 +4,11 @@ It's in the nature of any customizable plugin that things will go wrong, whether
 
 # Debug Levels
 
-Currently there are four debug levels you can set the plugin to, they range from 0-3.
+Currently there are six debug levels you can set the plugin to, they range from 0-5.
 
-- A debug level of 3 will show you all debug messages being fired
+- A debug level of 5 will show you all debug messages being fired
+- A debug level of 4 will show you debug messages with the level of warning, severe, info and dev
+- A debug level of 3 will show you debug messages with the level of warning, severe and info
 - A debug level of 2 will show you debug messages with the level of warning and severe
 - A debug level of 1 will show you debug messages with the level of severe
 - A debug level of 0 will show you very little to no debug messages
@@ -24,9 +26,9 @@ To change via the config.yml you first need to find the file in the root folder 
 debug-level: 2
 ```
 
-Change the value in the debug-level field to any number between 0-3. If the provided number is greater than three it will be set to three. If it is less than zero, it will be set to zero. To apply this change, either restart the server or use the innovative items reload command.
+Change the value in the debug-level field to any number between 0-5. If the provided number is greater than five it will be set to five. If it is less than zero, it will be set to zero. To apply this change, either restart the server or use the innovative items reload command.
 
-The other way to change the debug level is to use the in game command "***innovativeitems debug {0-3}***". Doing this will automatically update the debug level in game and update the config.yml to match those changes.
+The other way to change the debug level is to use the in game command "***innovativeitems debug {0-5}***". Doing this will automatically update the debug level in game and update the config.yml to match those changes.
 
 # Final Thoughts
 
