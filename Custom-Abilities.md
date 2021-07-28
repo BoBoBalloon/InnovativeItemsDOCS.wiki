@@ -27,6 +27,8 @@ Below are links to useful resources that go into more detail regarding the key e
 
 For more details regarding keywords click [here](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Keywords)!
 
+For more details regarding conditions click [here](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Conditions)!
+
 For more details regarding targeters click [here](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Targeters)!
 
 For more details regarding triggers click [here](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Triggers)!
