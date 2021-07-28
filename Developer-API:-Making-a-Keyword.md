@@ -152,7 +152,7 @@ Once we have the function manager, we need to call the registerKeywords method a
 public void onLoad() {
     FunctionManager functionManager = InnovativeItemsAPI.getFunctionManager();
 
-    functionManager.registerKeyword(new SuicideKeyword());
+    functionManager.registerKeywords(new SuicideKeyword());
 }
 ```
 
