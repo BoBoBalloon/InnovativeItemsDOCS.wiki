@@ -15,3 +15,4 @@
 - [Update Checker](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Update-Checker)
 
 - [Developer API](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API)
+  - [Making a Keyword](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Keyword)
