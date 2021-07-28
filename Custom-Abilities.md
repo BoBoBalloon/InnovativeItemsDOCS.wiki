@@ -4,11 +4,13 @@ In this section we will go over the components that make up an ability and provi
 
 # Overview
 
-Abilities are the most complex part of the plugin. This is because they are customizable. Abilities can be broken down into two sections: keywords and trigger. The trigger is the event in game that causes the ability to fire when an item with the ability is used or involved. The keywords section are all the keywords used to give the ability meaning and function. Keywords are made in Java by a developer using the developer API or built into the plugin for anyone to use. An example of an ability is provided below:
+Abilities are the most complex part of the plugin. This is because they are customizable. Abilities can be broken down into three sections: keywords, conditions and trigger. The trigger is the event in game that causes the ability to fire when an item with the ability is used or involved. The keywords section are all the keywords used to give the ability meaning and function. The conditions are true or false statements that depending or their value will prevent the ability to fire. Keywords and conditions are made in Java by a developer using the developer API or built into the plugin for anyone to use. An example of an ability is provided below:
 
 ```
 test-ability:
   trigger: 'right-click'
+  conditions:
+    - 'isclearweather()'
   keywords:
     - 'damage(?player, 1)'
     - 'delay(40)'
@@ -16,10 +18,11 @@ test-ability:
     - 'particle(?player, FLAME, 20, 0, 0, 0)'
 ```
 
-This ability has the name of *test-ability*.  It also has the trigger of *right-click*. This trigger will fire any time the player holding the item right clicks the air. The keywords section would damage the player who right clicked for half a heart of damage and after a delay of two seconds, it will give them the jump boost potion effect and fire the flame particles at their location.
+This ability has the name of *test-ability*.  It also has the trigger of *right-click*. This trigger will fire any time the player holding the item right clicks the air. The conditions section would first check if it is not raining or snowing in the world the ability was fired. If this value is false, the keywords section will not be triggered. The keywords section would damage the player who right clicked for half a heart of damage and after a delay of two seconds, it will give them the jump boost potion effect and fire the flame particles at their location.
 
-(Keep in mind that keywords are read and executed from top to bottom)
+(Keep in mind that keywords and conditions are read and executed from top to bottom)
 
+A trigger field and keywords section are required for an ability to be read and adding into the game, but you may omit the conditions section if you would not like any conditions.
 
 # More information
 
