@@ -44,3 +44,5 @@ If a condition can take more than one targeter inside of an argument, they will 
 | --- | --- | --- | --- |
 | isclearweather | Will check if the weather is sunny (not raining or snowing) | nothing | - 'isclearweather()' |
 | isinbiome | Will check if the target is in the specified biome | ?player\|?entity\|?block {[biome](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)} | - 'isinbiome(?player, PLAINS)' |
+| ishealthat | Will check if the target has a certain amount of health | ?player\|?entity {amount} {=,>,<} | - 'ishealthat(?player, 5, >)' |
+| istime | Will check if the time of day matches the provided time of day | {MORNING,NOON,NIGHT} | - 'istime(NIGHT)' |
