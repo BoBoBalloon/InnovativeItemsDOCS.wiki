@@ -70,9 +70,9 @@ protected void calling(ImmutableList<Object> arguments, RuntimeContext context) 
        target = context.getPlayer();
     }
 
-    if (rawTarget == KeywordTargeter.ENTITY && context instanceof DamageContext) {
-       DamageContext damageContext = (DamageContext) context;
-       target = damageContext.getEntity();
+    if (rawTarget == KeywordTargeter.ENTITY && context instanceof EntityContext) {
+       EntityContext entityContext = (EntityContext) context;
+       target = entityContext.getEntity();
     }
 
     target.setHealth(0);
@@ -110,9 +110,9 @@ public class SuicideKeyword extends Keyword {
            target = context.getPlayer();
         }
 
-        if (rawTarget == KeywordTargeter.ENTITY && context instanceof DamageContext) {
-           DamageContext damageContext = (DamageContext) context;
-           target = damageContext.getEntity();
+        if (rawTarget == KeywordTargeter.ENTITY && context instanceof EntityContext) {
+           EntityContext entityContext = (EntityContext) context;
+           target = entityContext.getEntity();
         }
 
         target.setHealth(0);
