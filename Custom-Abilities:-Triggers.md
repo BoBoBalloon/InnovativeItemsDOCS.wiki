@@ -31,3 +31,4 @@ Below is a list of all valid triggers that you may reference while writing new a
 | damage-taken | When the player takes damage from an entity | ?player ?entity |
 | item-consume | When the player eats an item (like an apple or potion) | ?player |
 | timer:{tick delay} | Will trigger on a timer with a delay of the provided integer | ?player |
+| block-break | When the player breaks a block with the item in their main hand | ?player ?block |
