@@ -46,3 +46,9 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isinbiome | Will check if the target is in the specified biome | ?player\|?entity\|?block {[biome](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)} | - 'isinbiome(?player, PLAINS)' |
 | ishealthat | Will check if the target has a certain amount of health | ?player\|?entity {amount} {=,>,<} | - 'ishealthat(?player, 5, >)' |
 | istime | Will check if the time of day matches the provided time of day | {MORNING,NOON,NIGHT} | - 'istime(NIGHT)' |
+| ispermissionpresent | Will check if the target has the specified permission | ?player\|?entity {permission} | - 'ispermissionpresent(?player, test.permission)' |
+| isgamemode | Will check if the target is on the specified gamemode | ?player\|?entity {[gamemode](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html)} | - 'isgamemode(?player, SURVIVAL)' |
+| isholdingitem | Will check if the target is holding at least the provided amount of a vanilla item | ?player\|?entity {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} | - 'isholdingitem(?player, DIRT, 1)' |
+| isholdingcustomitem | Will check if the target is holding at least the provided amount of an innovative custom item | ?player\|?entity {item name} {amount} | - 'isholdingcustomitem(?player, blood-blade, 1)' |
+| iswearingitem | Will check if the target is wearing a vanilla item in the specified slot | ?player\|?entity {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {HEAD,CHEST,LEGS,FEET,ANY} | - 'iswearingitem(?player, DIAMOND_CHESTPLATE, CHEST)' |
+| iswearingcustomitem | Will check if the target is wearing a custom innovative item in the specified slot | ?player\|?entity {item name} {HEAD,CHEST,LEGS,FEET,ANY} | - 'iswearingcustomitem(?player, test-armor, ANY)' |
