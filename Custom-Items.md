@@ -213,7 +213,9 @@ blood-blade:
       GENERIC_MOVEMENT_SPEED: 50
 ```
 
-The example above would link the ability by the name of *lifesteal* to the blood blade item
+The example above would link the ability by the name of *lifesteal* to the blood blade item.
+
+If you intend to make an item specific ability that has no need to be referenced elsewhere, it is recomended to make an anonymous ability instead. You can read more about anonymous abilities [here](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Anonymous-Abilities).
 
 # Final Thoughts
 
