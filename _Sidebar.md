@@ -2,6 +2,7 @@
 
 - [Custom Items](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items)
   - [Advanced Guide](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced)
+  - [Anonymous Abilities](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Anonymous-Abilities)
 
 - [Custom Abilities](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities)
   - [Keywords](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Keywords)
