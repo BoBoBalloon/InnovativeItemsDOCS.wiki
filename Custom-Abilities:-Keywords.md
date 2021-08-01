@@ -44,3 +44,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | givecustomitem | Gives an innovative custom item to a player | ?player\|?entity {item name} {amount} | - 'givecustomitem(?player, blood-blade, 1)' |
 | removehelditem | Removes a set amount of the item the target is holding | ?player\|?entity {amount} | - 'removehelditem(?player, 2)' |
 | gamemode | Sets the targets gamemode | ?player\|?entity {[gamemode](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html)} | - 'gamemode(?player, creative)' |
+| velocity | Adds to the targets velocity | ?player\|?entity {change in x} {change in y} {change in z} | - 'velocity(?player, 0, 1.5, 0)' |
