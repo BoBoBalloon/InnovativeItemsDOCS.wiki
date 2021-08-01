@@ -32,3 +32,4 @@ Below is a list of all valid triggers that you may reference while writing new a
 | item-consume | When the player eats an item (like an apple or potion) | ?player |
 | timer:{tick delay} | Will trigger on a timer with a delay of the provided integer | ?player |
 | block-break | When the player breaks a block with the item in their main hand | ?player ?block |
+| none | This trigger will never fire naturally, it can only be fired via the execute command or ability and randomability keywords | ?player |
