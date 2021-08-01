@@ -52,3 +52,5 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isholdingcustomitem | Will check if the target is holding at least the provided amount of an innovative custom item | ?player\|?entity {item name} {amount} | - 'isholdingcustomitem(?player, blood-blade, 1)' |
 | iswearingitem | Will check if the target is wearing a vanilla item in the specified slot | ?player\|?entity {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {HEAD,CHEST,LEGS,FEET,ANY} | - 'iswearingitem(?player, DIAMOND_CHESTPLATE, CHEST)' |
 | iswearingcustomitem | Will check if the target is wearing a custom innovative item in the specified slot | ?player\|?entity {item name} {HEAD,CHEST,LEGS,FEET,ANY} | - 'iswearingcustomitem(?player, test-armor, ANY)' |
+| isplayer | Will check if target is a player | ?entity | - 'isplayer(?entity)' |
+| issneaking | Will check if target is sneaking/crouching | ?player\|?entity | - 'issneaking(?player)' |
