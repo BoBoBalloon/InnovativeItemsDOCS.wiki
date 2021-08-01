@@ -34,4 +34,4 @@ If you are unsure what a full name of a class is, [click here](https://www.tutor
 
 # After Setting Up
 
-After you have setup the dependency you are ready to start writing some code. Please continue to the keyword and conditions section to learn more.
+After you have setup the dependency you are ready to start writing some code. Please continue to the [keyword](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Keyword) or [conditions](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Condition) section to learn more.
