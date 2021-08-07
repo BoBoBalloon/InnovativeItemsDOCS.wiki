@@ -54,11 +54,11 @@ public SuicideKeyword() {
 }
 ```
 
-This constructor gives the keyword the identifier of "suicide" and gives it one arguments that must be a targeter and can only be a player or entity targeter, if another targeter like block is provided, it will throw an error before you code is ever executed, so don't worry about that.
+This constructor gives the keyword the identifier of "suicide" and gives it one arguments that must be a targeter and can only be a player or entity targeter, if another targeter like block is provided, it will throw an error before your code is ever executed, so don't worry about that.
 
 # Make A New Keyword: calling() Method
 
-The calling method is where the magic happens. This is the code that is executed when the keyword is fired. The calling method has two arguments that are passed into it that you can use. The first is the list of parsed arguments that were parsed based on the elements you provided in the constructor. Because you set all the values in the constructor, you know what data type each element is, meaning it is safe to cast. The second is the runtime context. This is all of the information about how the event was fired and all of the info you need is there. For the suicide keyword, it would look like this:
+The calling method is where the magic happens. This is the code that is executed when the keyword is fired. The calling method has two arguments that are passed into it that you can use. The first is the list of arguments that were parsed based on the elements you provided in the constructor. Because you set all the values in the constructor, you know what data type each element is, meaning it is safe to cast without using the _instanceof_ keyword. The second is the runtime context. This is all of the information about how the event was fired and all of the info you need is there. For the suicide keyword, it would look like this:
 
 ```
 @Override
@@ -81,7 +81,7 @@ protected void calling(ImmutableList<Object> arguments, RuntimeContext context) 
 
 # Make A New Keyword: isAsync() Method
 
-Because abilities have the potential to impact server performance, all keywords have the option to run async. But some bukkit methods cannot run async, they will throw an error. In these cases they have to run on the main thread. If the keyword can run perfectly fine async, it is highly recommended to have this method return true. If there is no way around it and the call method must run on the main thread, return false. Because the suicide keyword is only setting health and not touching the damage method, it is possible to run this async. Because of this, I will opt to return true for this method, the example is here:
+Because abilities have the potential to impact server performance, all keywords have the option to run async. But some bukkit methods cannot run async, they will throw an error. In these cases they have to run on the main thread. If the keyword can run perfectly fine async, it is highly recommended to have this method return true. If there is no way around it and the calling method must run on the main thread, return false. Because the suicide keyword is only setting health and not touching the damage method, it is possible to run this async. Because of this, I will opt to return true for this method, the example is here:
 
 ```
 @Override
@@ -127,7 +127,7 @@ public class SuicideKeyword extends Keyword {
 
 # Registering The Keyword
 
-Once we have built our keyword object, now we need to register it so the Innovative Items plugin can use it. In our main class we need to override the ***onLoad method***. ***Do not put this inside the onEnable method***, as this will not load the keywords in time. Our method will look like this:
+Once we have made our keyword class, now we need to register it so the Innovative Items plugin can use it. In our main class we need to override the ***onLoad method***. ***Do not put this inside the onEnable method***, as this will not load the keywords in time for parsing. Our method will look like this:
 
 ```
 @Override
@@ -156,4 +156,4 @@ public void onLoad() {
 }
 ```
 
-And we are done, now we can use the suicide keyword in the innovative items config files just like any other keyword!
+And we are done, now we can use the suicide keyword in innovative items config files just like any other keyword!
