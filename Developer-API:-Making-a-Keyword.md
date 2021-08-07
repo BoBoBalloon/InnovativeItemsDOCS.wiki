@@ -42,7 +42,7 @@ The string is the identifier of the keyword. This is how it is identified in the
 ExpectedArguments: a functional interface used to allow any developer to parse the provided string in the configuration file to any object they like
 ExpectedTargeters: a class used to represent all the targeters that can be used in a given argument
 ExpectedValues: a class used to represent all primitive data types including strings that will be parsed from the provided string in the configuration file
-ExpectedManual: a wrapper class to the aforementioned ExpectedManual interface that allows support for error messages if parsing failed
+ExpectedManual: a wrapper class to the aforementioned ExpectedArguments interface that allows support for error messages if parsing failed
 ```
 
 Please use these classes to instruct the interpreter how to parse the given strings to objects that will be provided to you in the call method that will be explained in detail later in this tutorial.
