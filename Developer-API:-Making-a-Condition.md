@@ -99,7 +99,7 @@ public class IsGamemodeEqualToCondition extends Condition {
 
 # Registering The Condition
 
-Registering the condition is also almost the same as registering a keyword. The only difference is that instead of using the registerKeywords() method, you must use the registerConditions() method. If you forget how to register a keyword please refer back to the [keywords section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API%3A-Making-a-Keyword#registering-the-keyword). Just like keywords, _**this method must be called on the onLoad method of your main class**_!
+Registering the condition is also almost the same as registering a keyword. The only difference is that instead of using the registerKeywords() method, you must use the registerConditions() method. If you forget how to register a keyword please refer back to the [keywords section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API%3A-Making-a-Keyword#registering-the-keyword). Just like keywords, _**this method must be called on the onLoad method in your main class**_!
 
 ```
 @Override
