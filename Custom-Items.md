@@ -221,4 +221,4 @@ If you intend to make an item specific ability that has no need to be referenced
 
 Keep in mind not all these values are required.  The only required value is the material field and the name field, as long as those are present, the item will load.
 
-If you feel like you have a pretty good understanding of how generic items are loaded, maybe take a peak that the [advanced section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced).
+If you feel like you have a pretty good understanding of how generic items are loaded, maybe take a peek at the [advanced section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced).
