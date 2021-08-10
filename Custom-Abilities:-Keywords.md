@@ -45,3 +45,6 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | removehelditem | Removes a set amount of the item the target is holding | ?player\|?entity {amount} | - 'removehelditem(?player, 2)' |
 | gamemode | Sets the targets gamemode | ?player\|?entity {[gamemode](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameMode.html)} | - 'gamemode(?player, creative)' |
 | velocity | Adds to the targets velocity | ?player\|?entity {change in x} {change in y} {change in z} | - 'velocity(?player, 0, 1.5, 0)' |
+| switcheroo | Swaps the positions of the casting player and the trigger related entity | ?entity | - 'switcheroo(?entity)' |
+| actionbar | Sends an actionbar message to the targeted entity | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'actionbar(?player, &e&lHello World!)' |
+| titlemessage | Sends a title message to the targeted entity | ?player\|?entity {[title with color codes](https://minecraft.tools/en/color-code.php)} {[subtitle with color codes](https://minecraft.tools/en/color-code.php), could also be null for no subtitle} {ticks to fade in} {duration} {ticks to fade out} | - 'titlemessage(?player, &e&lHello World!, null, 0, 60, 0)' |
