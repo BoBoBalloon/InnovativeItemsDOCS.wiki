@@ -1,6 +1,6 @@
 # Intro
 
-Targeters are a vital component of keywords. They allow you to enter a placeholder value that changes based on the context of the ability being fired. For example, when you want to use the *damage* keyword to damage a player, the amount of damage stays the same but the targeted player changes based on the context of the execution.
+Targeters are a vital component of functions. They allow you to enter a placeholder value that changes based on the context of the ability being fired. For example, when you want to use the *damage* keyword to damage a player, the amount of damage stays the same but the targeted player changes based on the context of the execution.
 
 Please keep in mind that **every targeter must start with a "*?*"**, that is how the interpreter recognises targeters.
 
