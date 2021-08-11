@@ -48,3 +48,6 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | switcheroo | Swaps the positions of the casting player and the trigger related entity | ?entity | - 'switcheroo(?entity)' |
 | actionbar | Sends an actionbar message to the targeted entity | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} | - 'actionbar(?player, &e&lHello World!)' |
 | titlemessage | Sends a title message to the targeted entity | ?player\|?entity {[title with color codes](https://minecraft.tools/en/color-code.php)} {[subtitle with color codes](https://minecraft.tools/en/color-code.php), could also be null for no subtitle} {ticks to fade in} {duration} {ticks to fade out} | - 'titlemessage(?player, &e&lHello World!, null, 0, 60, 0)' |
+| teleport | Teleports the entity to the specified location | ?player\|?entity {x coordinate} {y coordinate} {z coordinate} {world name} | - 'teleport(?player, 50, 75, 100, world)' |
+| teleportto | Teleports the entity to the location of another targeter | ?player\|?entity ?player\|?entity\|?block | - 'teleportto(?player, ?entity)' |
+| time | Sets the time in the world | {MORNING,NOON,NIGHT} | - 'time(NIGHT)' |
