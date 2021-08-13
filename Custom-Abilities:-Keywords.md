@@ -25,8 +25,8 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | Keyword | Description | Arguments | Example |
 | --- | --- | --- | --- |
 | delay | Delays the rest of unexecuted keywords by a set amount | {delay in ticks} | - 'delay(20)' |
-| ability | Executes another ability *with the same trigger* | {ability name} | - 'ability(test-ability)' |
-| randomability | Executes a random ability from the list *with the same trigger* (separated by semicolons) | {ability name;ability name} | - 'randomability(test-ability;testing-2)' |
+| ability | Executes another ability *with a trigger that has at least the same targeters* | {ability name} | - 'ability(test-ability)' |
+| randomability | Executes a random ability from the list *with a trigger that has at least the same targeters* (separated by semicolons) | {ability name;ability name} | - 'randomability(test-ability;testing-2)' |
 | command | Executes a command from console (replaces player targeter with player name) | {command} | - 'command(tp ?player 5 10 2)' |
 | damage | Damages the targeted entity by a set amount | ?player\|?entity {amount of damage} | - 'damage(?player, 5)' |
 | heal | Heals the targeted entity by a set amount | ?player\|?entity {amount of healing} | - 'heal(?player, 5)' |
@@ -51,3 +51,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | teleport | Teleports the entity to the specified location | ?player\|?entity {x coordinate} {y coordinate} {z coordinate} {world name} | - 'teleport(?player, 50, 75, 100, world)' |
 | teleportto | Teleports the entity to the location of another targeter | ?player\|?entity ?player\|?entity\|?block | - 'teleportto(?player, ?entity)' |
 | time | Sets the time in the world | {MORNING,NOON,NIGHT} | - 'time(NIGHT)' |
+| sudo | Executes a command as a target entity | ?player\|?entity {command} | - 'sudo(?player, gamemode creative)' |
