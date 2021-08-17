@@ -52,3 +52,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | teleportto | Teleports the entity to the location of another targeter | ?player\|?entity ?player\|?entity\|?block | - 'teleportto(?player, ?entity)' |
 | time | Sets the time in the world | {MORNING,NOON,NIGHT} | - 'time(NIGHT)' |
 | sudo | Executes a command as a target entity | ?player\|?entity {command} | - 'sudo(?player, gamemode creative)' |
+| dropitem | Drops a vanilla minecraft item at the location of the target | ?player\|?entity\|?block {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} | - 'dropitem(?player, DIAMOND_SWORD, 3)' |
+| dropcustomitem | Drops a innovative custom item at the location of the target | ?player\|?entity\|?block {item name} {amount} | - 'dropcustomitem(?player, blood-blade, 1)' |
