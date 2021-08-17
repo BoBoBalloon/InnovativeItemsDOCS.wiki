@@ -75,6 +75,11 @@ protected void calling(ImmutableList<Object> arguments, RuntimeContext context) 
        target = entityContext.getEntity();
     }
 
+    if (target == null) {
+       //silently fail
+       return;
+    }
+
     target.setHealth(0);
 }
 ```
@@ -108,6 +113,11 @@ public class SuicideKeyword extends Keyword {
 
         if (rawTarget == KeywordTargeter.PLAYER) {
            target = context.getPlayer();
+        }
+
+        if (target == null) {
+           //silently fail
+           return;
         }
 
         if (rawTarget == KeywordTargeter.ENTITY && context instanceof EntityContext) {
