@@ -54,3 +54,6 @@ If a condition can take more than one targeter inside of an argument, they will 
 | iswearingcustomitem | Will check if the target is wearing a custom innovative item in the specified slot | ?player\|?entity {item name} {HEAD,CHEST,LEGS,FEET,ANY} | - 'iswearingcustomitem(?player, test-armor, ANY)' |
 | isplayer | Will check if target is a player | ?entity | - 'isplayer(?entity)' |
 | issneaking | Will check if target is sneaking/crouching | ?player\|?entity | - 'issneaking(?player)' |
+| isblocking | Will check if target is blocking with a shield | ?player\|?entity | - 'isblocking(?player)' |
+| isgliding | Will check if target is gliding with an elytra | ?player\|?entity | - 'isgliding(?player)' |
+| isentitytype | Will check if target is the provided entity type | ?player\|?entity {[entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html#enum.constant.summary)} | - 'isentitytype(?player, PLAYER)' |
