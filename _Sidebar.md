@@ -12,11 +12,11 @@
 
 - [Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector)
 
+- [Item Defender](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Item-Defender)
+
 - [Debug Level](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Debug-Level)
 
 - [Update Checker](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Update-Checker)
-
-- [Item Defender](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Item-Defender)
 
 - [Developer API](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API)
   - [Making a Keyword](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Keyword)
