@@ -16,6 +16,8 @@
 
 - [Update Checker](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Update-Checker)
 
+- [Item Defender](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Item-Defender)
+
 - [Developer API](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API)
   - [Making a Keyword](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Keyword)
   - [Making a Condition](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Condition)
