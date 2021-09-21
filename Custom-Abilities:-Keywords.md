@@ -54,4 +54,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | sudo | Executes a command as a target entity | ?player\|?entity {command} | - 'sudo(?player, gamemode creative)' |
 | dropitem | Drops a vanilla minecraft item at the location of the target | ?player\|?entity\|?block {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} | - 'dropitem(?player, DIAMOND_SWORD, 3)' |
 | dropcustomitem | Drops a innovative custom item at the location of the target | ?player\|?entity\|?block {item name} {amount} | - 'dropcustomitem(?player, blood-blade, 1)' |
-| explode | Creates an explosion at the target location | ?player\|?entity\|?block {power/yield} {should break blocks} | - 'sudo(?player, 4, false)' |
+| explode | Creates an explosion at the target location | ?player\|?entity\|?block {power/yield} {should break blocks} | - 'explode(?player, 4, false)' |
+| shootprojectile | Shoots a projectile the way the executing player is facing | {[projectile type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Projectile.html)} | - 'shootprojectile(WITHER_SKULL)' |
