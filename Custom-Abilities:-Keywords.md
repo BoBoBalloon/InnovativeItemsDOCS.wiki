@@ -14,7 +14,7 @@ An example of a keyword named *test* without any arguments is provided below:
 
 Keywords are structured so that the name of the keyword is first, after that parentheses, inside of said parentheses contains all the arguments with commas separating each one. If you do not follow this syntax the keyword will fail to load and you will be notified with a warning in console.
 
-# List of Valid Keywords
+# List of Native Keywords
 
 Below will be a list of all built in keywords that you may reference while writing new abilities.
 
