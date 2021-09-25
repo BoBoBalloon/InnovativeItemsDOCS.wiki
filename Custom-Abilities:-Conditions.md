@@ -32,7 +32,7 @@ test-ability:
 
 This one little exclamation point drastically changes the meaning of the condition. Now it will test the condition by the name of *test*, if *test* comes back with a value of true, no message will be sent. If *test* came back with a value of false, it will send a message to the player who right clicked "You passed the condition!". Meaning it inverts the true or false, so if test came back as true, it would become false, but if it came back as false, it would become true.
 
-# List of Valid Conditions
+# List of Native Conditions
 
 Below will be a list of all built in conditions that you may reference while writing new abilities.
 
