@@ -1,5 +1,7 @@
 # Intro
 
+Please keep in mind this section goes over a feature that is only availible for the premium version of the plugin...
+
 Before reading this section it is highly recommended to first read [the basic ability section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities) to have a decent grasp of the purpose of this feature.
 
 When writing multiple custom items, there may come a time where you wish to build an ability for that item, and should only be used by that same item. But to make that ability you would have to add it in the abilities directory which could lead to unorganised configuration. Now a simple solution would be to have a seperate YML file for every custom item, but this would lead to the abilities directory to be incredibly large and difficult to traverse. To combat this, you can use anonymous abilities.
