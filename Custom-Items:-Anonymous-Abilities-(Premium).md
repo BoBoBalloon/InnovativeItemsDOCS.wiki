@@ -1,6 +1,6 @@
 # Intro
 
-Please keep in mind this section goes over a feature that is only availible for the premium version of the plugin...
+Please keep in mind this section goes over a feature that is only available for the premium version of the plugin...
 
 Before reading this section it is highly recommended to first read [the basic ability section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities) to have a decent grasp of the purpose of this feature.
 
