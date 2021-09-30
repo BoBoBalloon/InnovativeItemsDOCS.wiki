@@ -9,6 +9,7 @@
   - [Conditions](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Conditions) 
   - [Targeters](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Targeters)
   - [Triggers](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Triggers)
+  - [Cooldowns](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Abilities:-Cooldowns)
 
 - [Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector)
 
