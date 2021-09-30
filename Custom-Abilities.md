@@ -9,6 +9,7 @@ Abilities are the most complex part of the plugin. This is because they are extr
 ```
 test-ability:
   trigger: 'right-click'
+  cooldown: 20
   conditions:
     - 'isclearweather()'
   keywords:
