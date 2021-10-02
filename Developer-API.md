@@ -1,6 +1,6 @@
 # Intro
 
-(This section is for Java developers, if you do not know Java this section will not be useful)
+(This section is for Java developers, if you do not know Java or other languages that run on the JVM this section will not be useful)
 
 As shown throughout the rest of the wiki pages and documentation, this is customizable plugin, it allows those with zero Java experience to make their dreams a reality. But the functionality of the functions used must come from somewhere. Well, this section of the documentation will go over the function manager system and how to create and register your own custom keywords and conditions.
 
