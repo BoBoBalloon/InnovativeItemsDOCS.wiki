@@ -22,3 +22,4 @@
 - [Developer API](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API)
   - [Making a Keyword](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Keyword)
   - [Making a Condition](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Condition)
+  - [Dependant Functions](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Dependant-Functions)
