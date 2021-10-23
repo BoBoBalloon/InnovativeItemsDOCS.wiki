@@ -58,3 +58,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | shootprojectile | Fires a projectile the way the executing player is facing | {[projectile type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Projectile.html)} | - 'shootprojectile(WITHER_SKULL)' |
 | setequipmentslot | Sets the equipment slot on the provided player | ?player\|?entity {item name or [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {HAND,OFFHAND,HEAD,CHEST,LEGS,FEET} {is custom item} | - 'setequipmentslot(?player, DIAMOND_HELMET, HEAD, false)' |
 | lunge | Causes the entity to jump towards the direction they are facing | ?player\|?entity {multiplier} | - 'lunge(?player, 1.5)' |
+| mythicmobsskill | Executes a mythicmobs skill (requires MythicMobs) | {skill name} ?entity | - 'mythicmobsskill(SummonSkeletons, ?entity)' |
