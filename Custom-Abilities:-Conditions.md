@@ -15,7 +15,7 @@ test-ability:
     - 'message(?player, You passed the condition!)'
 ```
 
-Conditions are structured the exact same way as keywords, meaning if you enter an invalid value, the console will inform you of this mistake when the plugin is first loaded or reloaded and the condition or keyword will fail to load. The ability above named *test-ability* will only fire when the player right clicks a block or air. And it will test the condition by the name of *test*, if *test* comes back with a value of true, it will send a message to the player who right clicked "You passed the condition!". If *test* came back with a value of false, no message would be sent.
+Conditions are structured the exact same way as keywords, meaning if you enter an invalid value, the console will inform you of this mistake when the plugin is first loaded or reloaded and the condition will fail to load. The ability above named *test-ability* will only fire when the player right clicks a block or air. And it will test the condition by the name of *test*, if *test* comes back with a value of true, it will send a message to the player who right clicked "You passed the condition!". If *test* came back with a value of false, no message would be sent.
 
 # The Not Operator (!)
 
