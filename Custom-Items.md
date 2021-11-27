@@ -184,6 +184,37 @@ blood-blade:
 
 In this example with the blood-blade item, the placeable field would have no affect. This is because the material _DIAMOND_SWORD_ is not a block that can be placed on the ground. But if the material was _DIRT_, this would prevent it from being placed. This field is set to true by default.
 
+# Soulbound
+
+In minecraft, when you die, you lose all of your items. With the soulbound field set to true, the item will be given back to the player when they respawn and will not drop the item on death.
+
+```
+blood-blade:
+  material: 'DIAMOND_SWORD'
+  display-name: '&4&lBlood Blade'
+  custom-model-data: 987
+  unbreakable: true
+  placeable: false
+  soulbound: true #LOOK HERE!!!
+  lore:
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
+  enchantments:
+    DAMAGE_ALL: 150
+  flags:
+    - 'HIDE_ENCHANTS'
+    - 'HIDE_ATTRIBUTES'
+  attributes:
+    ALL:
+      GENERIC_MAX_HEALTH: 20
+    HAND:
+      GENERIC_MAX_HEALTH: 500
+      GENERIC_MOVEMENT_SPEED: 50
+```
+
+The example above shows how to use the *soulbound* field to make an item not dropped on death, if you want your item to not be soulbound, there is no need to include this field as all items have this field set to false by default. This field has no affect if the gamerule *keep-inventory* is set to true. Also please keep in mind that items saved on death are only stored in memory meaning if a player were to die with a soulbound item and quit the game and the server restarted before they respawned, the next time they log back in their soulbound items would be lost.
+
 # Ability
 
 Lastly, we provide support for linking custom abilities written by you, to be linked to the items you create, an example can be found here:
@@ -196,6 +227,7 @@ blood-blade:
   custom-model-data: 987
   unbreakable: true
   placeable: false
+  soulbound: true
   lore:
     - ''
     - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
