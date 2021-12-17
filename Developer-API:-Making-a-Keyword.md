@@ -27,7 +27,7 @@ public class SuicideKeyword extends Keyword {
 
     @Override
     public boolean isAsync() {
-        return true;
+        
     }
 }
 ```
