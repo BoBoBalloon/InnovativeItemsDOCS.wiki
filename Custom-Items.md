@@ -31,6 +31,8 @@ As shown above you set the display name using the *display-name* field and set t
 
 These fields also support color codes as shown above, you can find all the color codes [here](https://minecraft.tools/en/color-code.php)
 
+In the premium version of the plugin, these fields also support hex color codes, an example for the color black would be _**&#000000test**_
+
 # Enchantments
 
 On top of that there is also support for enchantments, let's say we wanted to give the blood blade item sharpness 150, that would be as easy as this:
