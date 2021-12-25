@@ -43,6 +43,7 @@ ExpectedArguments: a functional interface used to allow any developer to parse t
 ExpectedTargeters: a class used to represent all the targeters that can be used in a given argument
 ExpectedPrimitive: a class used to represent all primitive data types including strings that will be parsed from the provided string in the configuration file
 ExpectedManual: a class used to provide an implementation to a functional interface with the same shape as the aforementioned ExpectedArguments interface that allows support for error messages if parsing failed
+ExpectedEnum<T extends Enum<T>>: a class used to parse any member of a given enum's class from a provided string in the configuration file (the class makes the assumption that the enum member will follow proper conventions and will be uppercase due to all enum members being constants)
 ```
 
 Please use these classes to instruct the interpreter how to parse the given strings to objects that will be provided to you in the call method that will be explained in detail later in this tutorial.
