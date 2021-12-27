@@ -10,6 +10,8 @@ Abilities are the most complex part of the plugin. This is because they are extr
 test-ability:
   trigger: 'right-click'
   cooldown: 20
+  show-cooldown: '&cYou can use this ability again in {cooldown}'
+  show-cooldown-type: 'ACTION_BAR'
   conditions:
     - 'isclearweather()'
   keywords:
