@@ -16,4 +16,4 @@ test-ability:
     - 'message(?player, it has been at least one second since you last used this ability)'
 ```
 
-You can find the list of options to the show-cooldown-type field [here](https://javadoc.io/doc/net.md-5/bungeecord-chat/latest/net/md_5/bungee/api/ChatMessageType.html).
+You can find the list of options to the show-cooldown-type field [here](https://javadoc.io/doc/net.md-5/bungeecord-chat/latest/net/md_5/bungee/api/ChatMessageType.html#enum.constant.detail).
