@@ -2,36 +2,15 @@
 
 When making a minecraft server, it is best to assume that not all your players are knowledgeable about the backend work that is done to make everything run smoothly. Because of this some players may try and use custom items you have made in crafting recipes that will destroy the custom item. After that it would be safe to assume that they would come to you asking for help to give them back their item. But from your perspective this could be a player who is lying to you to get their hands on a valuable item for free. To prevent this from happening, the item defender system was created.
 
-# Features
-
-The item defender is capable of preventing players doing the following with custom items:
-* Crafting
-* Smelting
-* Brewing
-* Smithing
-
 # What you can do
 
-This system may negatively interact with other plugins that add custom crafting recipes in the game. To prevent this conflict you have the ability to disable some of the item defenders features. The following features can be disabled:
-* Crafting Prevention
-* Smelting Prevention
-* Brewing Prevention
+This system may negatively interact with other plugins that add custom crafting recipes in the game. To prevent this conflict you have the ability to disable some of the item defenders features. 
 
-To disable these features please go into the plugin root folder and go into the file named "config.yml", this is the main config file with many general options for the plugin. Once you are there, look for the section named "item-defender". Once you have found it, there should be three options: allow-crafting, allow-smelting and allow-brewing.
+Because the customization of this system is based on plugin conflicts the only way to modify the system is via the developer api. This means if you are not experienced in Java this section is worthless to you and is only valuable to other Java developers using the plugin.
 
-The allow-crafting option will make sure that if a player attempts to craft an item using a custom item as an ingredient, the item defender will prevent them from doing so. If this value is set to true, the item-defender will not interfere with crafting.
+To get the instance of the ItemDefender first add InnovativeItems as a dependency to your plugin, to do that you can follow the steps shown on the [first developer API page](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API).
 
-The allow-smelting option will make sure that if a player attempts to smelt an item using a custom item as an ingredient or as fuel, the item defender will prevent them from doing so. If this value is set to true, the item-defender will not interfere with smelting.
-
-The allow-brewing option will make sure that if a player attempts to brew an item using a custom item as an ingredient or as fuel, the item defender will prevent them from doing so. If this value is set to true, the item-defender will not interfere with brewing.
-
-```
-#The item defender will make sure players can't use custom items on vanilla interactions#
-item-defender:
-  allow-crafting: false #if true, when a custom item is used in a crafting recipe, the item defender will not prevent it
-  allow-smelting: false #if true, when a custom item is used in a furnace recipe, the item defender will not prevent it
-  allow-brewing: false #if true, when a custom item is used in a brewing recipe, the item defender will not prevent it
-```
+Once InnovativeItems is added as a dependency you can access the InnovativeItemsAPI class. That class has a static method called getItemDefender() that you can use to get the instance of the item defender. Once you have the instance of the ItemDefender class you can use the getBlacklistedInventories() instance method to get a mutable set of all the types of inventories the defender prevents custom items to be interacted with. You can add and remove any type you like. 
 
 # Final Thoughts
 
