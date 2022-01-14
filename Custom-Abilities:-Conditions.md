@@ -34,7 +34,7 @@ This one little exclamation point drastically changes the meaning of the conditi
 
 # List of Native Conditions
 
-Below will be a list of all built in conditions that you may reference while writing new abilities.
+Below will be a list of all built-in conditions that you may reference while writing new abilities.
 
 If a condition can take more than one targeter inside of an argument, they will be separated by "|".
 
