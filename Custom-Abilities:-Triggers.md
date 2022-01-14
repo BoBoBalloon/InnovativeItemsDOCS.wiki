@@ -15,9 +15,9 @@ test-ability:
 
 To elaborate, this ability named *test-ability* would only fire when the player would right click the air with this item in their hand or off-hand. Once it fires, it would damage the player for half a heart.
 
-# List of Valid Triggers
+# List of Native Triggers
 
-Below is a list of all valid triggers that you may reference while writing new abilities:
+Below is a list of all built-in triggers that you may reference while writing new abilities:
 
 (Remember, this is an incomplete list and triggers can be removed and added at any time)
 
