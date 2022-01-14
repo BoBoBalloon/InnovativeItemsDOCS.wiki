@@ -16,7 +16,7 @@ Keywords are structured so that the name of the keyword is first, after that par
 
 # List of Native Keywords
 
-Below will be a list of all built in keywords that you may reference while writing new abilities.
+Below will be a list of all built-in keywords that you may reference while writing new abilities.
 
 If a keyword can take more than one targeter inside of an argument, they will be separated by "|".
 
