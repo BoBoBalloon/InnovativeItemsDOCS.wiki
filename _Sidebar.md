@@ -24,4 +24,4 @@
   - [Making a Condition](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-a-Condition)
   - [Dependent Functions](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Dependent-Functions)
   - [Making an Ability Trigger](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-an-Ability-Trigger)
-    -[Advanced Guide](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-an-Ability-Trigger:-Advanced)
+    - [Advanced Guide](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API:-Making-an-Ability-Trigger:-Advanced)
