@@ -130,7 +130,7 @@ public class PickupItemTrigger extends AbilityTrigger<EntityPickupItemEvent, Run
 
 # Registering the Ability Trigger
 
-Just like with functions, ability triggers must be registered via the FunctionManager that can be obtained using the InnovativeItemsAPI utility class. Also please remember that like functions, ability triggers must be registered on the onLoad() method, it will not work if you register on the onEnable() method of your main class.
+Just like with functions, ability triggers must be registered via the FunctionManager that can be obtained using the InnovativeItemsAPI utility class. Please remember that like functions, ability triggers must be registered on the onLoad() method, it will not work if you register on the onEnable() method of your main class. Also, don't worry about registering the bukkit event listener, that is handled in the backend for you.
 
 ```
 @Override
