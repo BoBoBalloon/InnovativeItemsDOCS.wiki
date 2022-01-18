@@ -10,7 +10,7 @@ Keep in mind that because of this, the api will never call the fromEvent() or tr
 
 ```
 @ManuallyRegister
-public class TestTrigger extends AbilityTrigger<?,?> { //in this case, both the generic types are meaningless so you can make them whatever you want, you still need a valid identifier and regex though.
+public class TestTrigger extends AbilityTrigger<?, ?> { //in this case, both the generic types are meaningless so you can make them whatever you want, you still need a valid identifier and regex though.
     public TestTrigger() {
         super("test", null, Event.class, RuntimeContext.class, (event, player) -> Collections.emptyList(), null);
     }
