@@ -25,12 +25,12 @@ After that, add a hard depend to the Innovative Items plugin in the plugin.yml l
 ```
 name: (name of plugin here)
 version: (version of plugin here)
-main: (full class name of main class here)
+main: (fully-qualified class name of main class here)
 api-version: (minecraft version here)
 depend: [InnovativeItems]
 ```
 
-If you are unsure what a full name of a class is, [click here](https://www.tutorialspoint.com/get-the-fully-qualified-name-of-a-class-in-java).
+If you are unsure what a fully-qualified name of a class is, [click here](https://www.tutorialspoint.com/get-the-fully-qualified-name-of-a-class-in-java).
 
 # After Setting Up
 
