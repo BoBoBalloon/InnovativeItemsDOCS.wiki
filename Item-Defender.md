@@ -6,7 +6,23 @@ When making a minecraft server, it is best to assume that not all your players a
 
 This system may negatively interact with other plugins that add custom crafting recipes in the game. To prevent this conflict you have the ability to disable some of the item defenders features. 
 
-Because the customization of this system is based on plugin conflicts the only way to modify the system is via the developer api. This means if you are not experienced in Java this section is worthless to you and is only valuable to other Java developers using the plugin.
+There are two options, one is via the main configuration file and the other is via the developer api.
+
+# Configuration
+
+If you go into the main configuration file there should be a section titled: item-defender. If such a section does not exist you can either create it yourself or delete the main configuration file and let the plugin generate a new one. The section should look like this:
+```
+#The item defender will ensure that custom items are not used in unintended ways that could destroy the item#
+item-defender:
+  enabled: true #if false the item defender system will not function at all
+  close-inventories: true #if true not only will the system disable interaction with the inventory but also close it
+```
+
+The comments explain each function of the options and you can you can use them as you please.
+
+# Developer API
+
+This next part explains the second option using the developer api, if you are not proficient at Java please disregard this section.
 
 To get the instance of the ItemDefender first add InnovativeItems as a dependency to your plugin, to do that you can follow the steps shown on the [first developer API page](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Developer-API).
 
