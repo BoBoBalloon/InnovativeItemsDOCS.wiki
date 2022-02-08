@@ -29,7 +29,7 @@ public class IsGamemodeEqualToCondition extends Condition {
 
     @Override
     public boolean isAsync() {
-        return true;
+        
     }
 }
 ```
