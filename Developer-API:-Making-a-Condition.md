@@ -43,7 +43,7 @@ I will complete the constructor below:
 ```
 public IsGamemodeEqualToCondition() {
     super("isgamemodeequalto", 
-         new ExpectedManual((rawValue, context) -> Gamemode.valueOf(rawValue.toUpperCase()), "gamemode"));
+         new ExpectedEnum<>(Gamemode.class, "gamemode"));
 }
 ```
 
@@ -82,7 +82,7 @@ Now we have talked about all the parts of the condition object you must implemen
 public class IsGamemodeEqualToCondition extends Condition {
     public IsGamemodeEqualToCondition() {
         super("isgamemodeequalto", 
-        new ExpectedManual((rawValue, context) -> Gamemode.valueOf(rawValue.toUpperCase()), "gamemode"));
+        new ExpectedEnum<>(Gamemode.class, "gamemode"));
     }
 
     @Override
