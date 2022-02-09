@@ -6,7 +6,7 @@ This section goes over making a more advanced type of ability trigger, this tuto
 
 As explained in the first tutorial, bukkit events are automatically registered by the api so you don't have to. While this feature is convenient, it might get in the way when you intend to make more complex triggers. The api currently only supports one bukkit event per ability trigger, in some cases this might not be enough and it might get in your way. To combat this, you can use the ManuallyRegister annotation on your ability trigger's class header to inform the api that you would not like it to register any bukkit events for you. 
 
-Keep in mind that because of this, the api will never call the fromEvent() or trigger() methods, so you can just throw an error like so:
+Keep in mind that because of this, the api will never call the fromEvent() or trigger() methods. So unless you call them yourself, you can just throw an error like so:
 
 ```
 @ManuallyRegister
