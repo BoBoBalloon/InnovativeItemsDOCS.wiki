@@ -17,7 +17,7 @@ public class PickupItemTrigger extends AbilityTrigger<Event, RuntimeContext> {
 
     }
 
-    @NotNull
+    @Nullable
     public RuntimeContext trigger(@NotNull Event event, @NotNull CustomItem item, @NotNull Ability ability) {
 
     }
@@ -43,7 +43,7 @@ public class PickupItemTrigger extends AbilityTrigger<EntityPickupItemEvent, Run
 
     }
 
-    @NotNull
+    @Nullable
     public RuntimeContext trigger(@NotNull EntityPickupItemEvent event, @NotNull CustomItem item, @NotNull Ability ability) {
 
     }
@@ -97,10 +97,10 @@ The trigger method will be called every time a custom item with an ability with 
 
 Do _**NOT**_ execute the provided ability inside of the trigger method, it will be handled for you.
 
-Since this trigger is pretty elementary, the trigger method will be pretty straightforward.
+Since this trigger is pretty elementary, the trigger method will be pretty straightforward. Keep in mind that this method is nullable and if you choose to return null the trigger will cancel it's current execution for that given item.
 
 ```
-@NotNull
+@Nullable
 public RuntimeContext trigger(@NotNull EntityPickupItemEvent event, @NotNull CustomItem item, @NotNull Ability ability) {
     return new RuntimeContext(this.fromEvent(event), ability);
 }
@@ -121,7 +121,7 @@ public class PickupItemTrigger extends AbilityTrigger<EntityPickupItemEvent, Run
         return (Player) event.getEntity(); //we can cast this safely because the predicate in the constructor already did an instanceof check
     }
 
-    @NotNull
+    @Nullable
     public RuntimeContext trigger(@NotNull EntityPickupItemEvent event, @NotNull CustomItem item, @NotNull Ability ability) {
         return new RuntimeContext(this.fromEvent(event), ability);
     }
