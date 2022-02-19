@@ -247,7 +247,7 @@ blood-blade:
       GENERIC_MOVEMENT_SPEED: 50
 ```
 
-In this example with the blood-blade item, the wearable field would have no affect. This is because the material _DIAMOND_SWORD_ is not a material that can be worn by a player. But if the material was _DIAMOND_HELMET_, this would prevent it from being worn on the player's head. This field is set to true by default.
+In this example with the blood-blade item, the wearable field would have no affect. This is because the material _DIAMOND_SWORD_ is not a material that can be worn by a player. But if the material was _DIAMOND_HELMET_, this would prevent it from being worn on the player's head, except when the player is in creative mode. This field is set to true by default.
 
 # Ability
 
