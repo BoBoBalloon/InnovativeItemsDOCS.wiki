@@ -40,7 +40,7 @@ If a condition can take more than one targeter inside of an argument, they will 
 
 (Remember, this is an incomplete list and conditions can be removed and added at any time)
 
-| Keyword | Description | Arguments | Example |
+| Condition | Description | Arguments | Example |
 | --- | --- | --- | --- |
 | isclearweather | Will check if the weather is sunny (not raining or snowing) | nothing | - 'isclearweather()' |
 | isinbiome | Will check if the target is in the specified biome | ?player\|?entity\|?block {[biome](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)} | - 'isinbiome(?player, PLAINS)' |
@@ -61,4 +61,11 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isblockat | Will check if block at the given location is the specified type | {x} {y} {z} {world name} {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'isblockat(100, 100, 100, world, DIRT)' |
 | isfacing | Will check if the provided entity is looking in the provided direction | ?player\|?entity {any cardinal direction} | - 'isfacing(?player, NORTHEAST)' |
 | isfalling | Will check if the provided entity is falling in the air | ?player\|?entity | - 'isfalling(?player)' |
-| isinregion | Will check if the provided location is inside a WorldGuard region (requires WorldGuard) | ?player\|?entity\|?block {world name} {region name} | - 'isinregion(?player, world, spawn)' |
+
+# List of Native Dependent Conditions
+
+Below is a separate list of conditions that depend on a specific plugin
+
+| Condition | Depend | Description | Arguments | Example |
+| --- | --- | --- | --- | --- |
+| isinregion | WorldGuard |  Will check if the provided location is inside a WorldGuard region | ?player\|?entity\|?block {world name} {region name} | - 'isinregion(?player, world, spawn)' |
