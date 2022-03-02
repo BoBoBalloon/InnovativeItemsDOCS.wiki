@@ -108,7 +108,7 @@ In minecraft, fireworks have a few extra options that other items do not. You ca
 test-firework:
   material: 'FIREWORK_ROCKET'
   firework:
-    flight-time: 40 #in ticks that are >= 1280 and <= 0
+    flight-time: 40 #in ticks that are less than or equal to 1280 and greater than or equal to 0
     effects:
       effect-one:
         flicker: true
