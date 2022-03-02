@@ -19,7 +19,7 @@ Conditions are structured the exact same way as keywords, meaning if you enter a
 
 # The Not Operator (!)
 
-In some programming languages, the not operator can be used to invert a value that is true or false (data type is known as a boolean or bool for short). This is also true with conditions. To use the not operator, place an exclamation point character before the name of the condition. In doing so, the opposite value will be expected. If we were to use the not operator with the exact same example in the example section above, it would look like this:
+In some programming languages, the not operator can be used to invert a value that is true or false (data type is known as a boolean or bool). This is also true with conditions. To use the not operator, place an exclamation point character before the name of the condition. In doing so, the opposite value will be expected. If we were to use the not operator with the exact same example in the example section above, it would look like this:
 
 ```
 test-ability:
