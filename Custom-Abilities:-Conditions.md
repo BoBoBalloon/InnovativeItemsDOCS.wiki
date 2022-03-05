@@ -61,6 +61,7 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isblockat | Will check if block at the given location is the specified type | {x} {y} {z} {world name} {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'isblockat(100, 100, 100, world, DIRT)' |
 | isfacing | Will check if the provided entity is looking in the provided direction | ?player\|?entity {any cardinal direction} | - 'isfacing(?player, NORTHEAST)' |
 | isfalling | Will check if the provided entity is falling in the air | ?player\|?entity | - 'isfalling(?player)' |
+| isinworld | Will check if the player is in the given world | {internal world name} | - 'isinworld(world_the_end)' |
 
 # List of Native Dependent Conditions
 
