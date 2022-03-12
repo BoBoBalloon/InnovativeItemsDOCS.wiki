@@ -35,3 +35,5 @@ Below is a list of all built-in triggers that you may reference while writing ne
 | none | This trigger will never fire naturally (meant for the innovative items execute command) | ?player |
 | crouch | When the player starts crouching/sneaking | ?player |
 | right-click-entity | When the player right clicks an entity while wearing or holding the item | ?player ?entity |
+| arrow-hit-entity | When the player shoots a bow and the arrow hits an entity | ?player ?entity |
+| arrow-hit-block | When the player shoots a bow and the arrow hits an block | ?player ?block |
