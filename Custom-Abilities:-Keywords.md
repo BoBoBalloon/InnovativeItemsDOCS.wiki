@@ -27,7 +27,7 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | delay | Delays the rest of unexecuted keywords by a set amount | {delay in ticks} | - 'delay(20)' |
 | ability | Executes another ability *with a trigger that has at least the same targeters* | {ability name} | - 'ability(test-ability)' |
 | randomability | Executes a random ability from the list *with a trigger that has at least the same targeters* (separated by semicolons) | {ability name;ability name} | - 'randomability(test-ability;testing-2)' |
-| command | Executes a command from console (replaces player targeter with player name) | {command} | - 'command(tp ?player 5 10 2)' |
+| command | Executes a command from console (replaces player targeter with player name and entity targeter with entity UUID or player name) | {command} | - 'command(tp ?player 5 10 2)' |
 | damage | Damages the targeted entity by a set amount | ?player\|?entity {amount of damage} | - 'damage(?player, 5)' |
 | heal | Heals the targeted entity by a set amount | ?player\|?entity {amount of healing} | - 'heal(?player, 5)' |
 | damagepercent | Damages the targeted entity by a percent of their max health | ?player\|?entity {percent} | - 'damagepercent(?player, 75)' |
@@ -58,3 +58,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | shootprojectile | Fires a projectile the way the executing player is facing | {[projectile type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Projectile.html)} | - 'shootprojectile(WITHER_SKULL)' |
 | setequipmentslot | Sets the equipment slot on the provided player | ?player\|?entity {item name or [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {HAND,OFFHAND,HEAD,CHEST,LEGS,FEET} {is custom item} | - 'setequipmentslot(?player, DIAMOND_HELMET, HEAD, false)' |
 | lunge | Causes the entity to jump towards the direction they are facing | ?player\|?entity {multiplier} | - 'lunge(?player, 1.5)' |
+| removeeffect | Removes a potion effect from an entity | ?player\|?entity {[name of effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)} | - 'removeeffect(?player, SLOW)' |
