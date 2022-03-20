@@ -1,6 +1,6 @@
 # Intro
 
-Abilities give server owners an immense amount of control over their custom items and allows them to bring their ideas to life. But, abilities need to get code from somewhere, and that's where keyword come in. Keywords are developed and registered by Java developers (via the developer API) and once registered can be used by anyone (regardless of Java expertise) to customize and innovate.
+Abilities give server owners an immense amount of control over their custom items and allow them to bring their ideas to life. But, abilities need to get code from somewhere, and that's where keywords come in. Keywords are developed and registered by Java developers (via the developer API) and once registered can be used by anyone (regardless of Java expertise) to customize and innovate.
 
 If you don't know Java and can't take advantage of the developer API that's fine, because there are a lot of keywords built into the plugin.
 
@@ -20,7 +20,7 @@ Below will be a list of all built-in keywords that you may reference while writi
 
 If a keyword can take more than one targeter inside of an argument, they will be separated by "|".
 
-(Remember, this is an incomplete list and keywords can be removed and added at any time)
+(Remember, this is an incomplete list, and keywords can be removed and added at any time)
 
 | Keyword | Description | Arguments | Example |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | teleport | Teleports the entity to the specified location | ?player\|?entity {x coordinate} {y coordinate} {z coordinate} {world name} | - 'teleport(?player, 50, 75, 100, world)' |
 | teleportto | Teleports the entity to the location of another targeter | ?player\|?entity ?player\|?entity\|?block | - 'teleportto(?player, ?entity)' |
 | time | Sets the time in the world | {MORNING,NOON,NIGHT} | - 'time(NIGHT)' |
-| sudo | Executes a command as a target entity | ?player\|?entity {command} | - 'sudo(?player, gamemode creative)' |
+| sudo | Executes a command as a target entity (replaces player targeter with player name and entity targeter with entity UUID or player name) | ?player\|?entity {command} | - 'sudo(?player, gamemode creative)' |
 | dropitem | Drops a vanilla minecraft item at the location of the target | ?player\|?entity\|?block {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} | - 'dropitem(?player, DIAMOND_SWORD, 3)' |
 | dropcustomitem | Drops a innovative custom item at the location of the target | ?player\|?entity\|?block {item name} {amount} | - 'dropcustomitem(?player, blood-blade, 1)' |
 | explode | Creates an explosion at the target location | ?player\|?entity\|?block {power/yield} {should break blocks} | - 'explode(?player, 4, false)' |
@@ -59,3 +59,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | setequipmentslot | Sets the equipment slot on the provided player | ?player\|?entity {item name or [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {HAND,OFFHAND,HEAD,CHEST,LEGS,FEET} {is custom item} | - 'setequipmentslot(?player, DIAMOND_HELMET, HEAD, false)' |
 | lunge | Causes the entity to jump towards the direction they are facing | ?player\|?entity {multiplier} | - 'lunge(?player, 1.5)' |
 | removeeffect | Removes a potion effect from an entity | ?player\|?entity {[name of effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)} | - 'removeeffect(?player, SLOW)' |
+| setblock | Changes the material of the block at the provided location | {x} {y} {z} {world name} {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'setblock(0, 0, 0, world, BEDROCK)' |
+| setblockat | Changes the material of the block at the location of the provided targeter | ?player\|?entity\|?block {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'setblockat(?player, AIR)' |
