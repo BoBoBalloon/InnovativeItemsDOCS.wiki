@@ -114,7 +114,7 @@ test-shield:
       - 'MOJANG RED'
 ```
 
-The patterns section functions the same way in the shield section as it does in the banner section. As for the color field, that represents the base color of the shield that is underlying all the patterns. All valid colors can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html#enum-constant-detail).
+The patterns section functions the same way in the shield section as it does in the [banner section](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Custom-Items:-Advanced#banners). As for the color field, that represents the base color of the shield that is underlying all the patterns. All valid colors can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html#enum-constant-detail).
 
 # Fireworks
 
