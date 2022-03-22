@@ -4,7 +4,7 @@ When using abilities there may be cases where you do not want your ability to tr
 
 # Example
 
-An example of an ability with a condition named *test* without any arguments is provided below:
+An example of ability with a condition named *test* without any arguments is provided below:
 
 ```
 test-ability:
@@ -15,11 +15,11 @@ test-ability:
     - 'message(?player, You passed the condition!)'
 ```
 
-Conditions are structured the exact same way as keywords, meaning if you enter an invalid value, the console will inform you of this mistake when the plugin is first loaded or reloaded and the condition will fail to load. The ability above named *test-ability* will only fire when the player right clicks a block or air. And it will test the condition by the name of *test*, if *test* comes back with a value of true, it will send a message to the player who right clicked "You passed the condition!". If *test* came back with a value of false, no message would be sent.
+Conditions are structured the same way as keywords, meaning if you enter an invalid value, the console will inform you of this mistake when the plugin is first loaded or reloaded and the condition will fail to load (this also includes the escape character and the like). The ability above named *test-ability* will only fire when the player right-clicks a block or air. And it will test the condition by the name of *test*, if *test* comes back with a value of true, it will send a message to the player who right-clicked "You passed the condition!". If *test* came back with a value of false, no message would be sent.
 
 # The Not Operator (!)
 
-In some programming languages, the not operator can be used to invert a value that is true or false (data type is known as a boolean or bool). This is also true with conditions. To use the not operator, place an exclamation point character before the name of the condition. In doing so, the opposite value will be expected. If we were to use the not operator with the exact same example in the example section above, it would look like this:
+In some programming languages, the not operator can be used to invert a value that is true or false (data type is known as a boolean or bool). This is also true with conditions. To use the not operator, place an exclamation point character before the name of the condition. In doing so, the opposite value will be expected. If we were to use the not operator with the same example in the example section above, it would look like this:
 
 ```
 test-ability:
@@ -30,7 +30,7 @@ test-ability:
     - 'message(?player, You passed the condition!)'
 ```
 
-This one little exclamation point drastically changes the meaning of the condition. Now it will test the condition by the name of *test*, if *test* comes back with a value of true, no message will be sent. If *test* came back with a value of false, it will send a message to the player who right clicked "You passed the condition!". Meaning it inverts the true or false, so if test came back as true, it would become false, but if it came back as false, it would become true.
+This one little exclamation point drastically changes the meaning of the condition. Now it will test the condition by the name of *test*, if *test* comes back with a value of true, no message will be sent. If *test* came back with a value of false, it will send a message to the player who right-clicked "You passed the condition!". Meaning it inverts the true or false, so if the test came back as true, it would become false, but if it came back as false, it would become true.
 
 # List of Native Conditions
 
@@ -38,7 +38,7 @@ Below will be a list of all built-in conditions that you may reference while wri
 
 If a condition can take more than one targeter inside of an argument, they will be separated by "|".
 
-(Remember, this is an incomplete list and conditions can be removed and added at any time)
+(Remember, this is an incomplete list, and conditions can be removed and added at any time)
 
 | Condition | Description | Arguments | Example |
 | --- | --- | --- | --- |
