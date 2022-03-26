@@ -81,3 +81,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | removeeffect | Removes a potion effect from an entity | ?player\|?entity {[name of effect](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)} | - 'removeeffect(?player, SLOW)' |
 | setblock | Changes the material of the block at the provided location | {x} {y} {z} {world name} {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'setblock(0, 0, 0, world, BEDROCK)' |
 | setblockat | Changes the material of the block at the location of the provided targeter | ?player\|?entity\|?block {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'setblockat(?player, AIR)' |
+| setexperience | Sets the experience of the provided player (not in levels) | ?player\|?entity {amount that is >= 0} | - 'setexperience(?player, 4)' |
+| addexperience | Changes the experience of the provided player (not in levels) | ?player\|?entity {amount} | - 'addexperience(?player, -3)' |
