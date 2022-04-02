@@ -36,4 +36,6 @@ Below is a list of all built-in triggers that you may reference while writing ne
 | crouch | When the player starts crouching/sneaking | ?player |
 | right-click-entity | When the player right clicks an entity while wearing or holding the item | ?player ?entity |
 | arrow-hit-entity | When the player shoots a bow and the arrow hits an entity | ?player ?entity |
-| arrow-hit-block | When the player shoots a bow and the arrow hits an block | ?player ?block |
+| arrow-hit-block | When the player shoots a bow and the arrow hits a block | ?player ?block |
+| double-left-click | When the player left clicks anything twice in half a second | ?player |
+| double-right-click | When the player right clicks anything twice in half a second | ?player |
