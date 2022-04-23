@@ -83,3 +83,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | setblockat | Changes the material of the block at the location of the provided targeter | ?player\|?entity\|?block {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} | - 'setblockat(?player, AIR)' |
 | setexperience | Sets the experience of the provided player (not in levels) | ?player\|?entity {amount that is >= 0} | - 'setexperience(?player, 4)' |
 | addexperience | Changes the experience of the provided player (not in levels) | ?player\|?entity {amount} | - 'addexperience(?player, -3)' |
+| modifydurability | Changes the durability of an item in the specified slot | ?player\|?entity {amount} {HAND,OFFHAND,HEAD,CHEST,LEGS,FEET,ALL} {should set durability or add} | - 'modifydurability(?player, -1, HAND, false)' |
