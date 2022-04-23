@@ -61,6 +61,7 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isusingitem | Will check if the player is using the provided vanilla item | ?player\|?entity {[material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#enum.constant.detail)} {amount} {HAND,OFF_HAND,HEAD,CHEST,LEGS,FEET,ANY} | - 'isusingitem(?player, DIAMOND_SWORD, 1, HAND)' |
 | isusingcustomitem | Will check if the player is using the provided custom item | ?player\|?entity {item name} {amount} {HAND,OFF_HAND,HEAD,CHEST,LEGS,FEET,ANY} | - 'isusingcustomitem(?player, blood-blade, 1, HAND)' |
 | isexperienceat | Will check if the player has a certain amount of experience | ?player\|?entity {amount} {=,>,<} | - 'isexperienceat(?player, 1000, =)' |
+| ishealthpercentat | Will check if the player has a certain percent of health | ?player\|?entity {percent} {=,>,<} | - 'ishealthpercentat(?player, 100, =)' |
 
 # List of Native Dependent Conditions
 
