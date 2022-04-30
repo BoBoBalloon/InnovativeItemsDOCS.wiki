@@ -62,6 +62,8 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isusingcustomitem | Will check if the player is using the provided custom item | ?player\|?entity {item name} {amount} {HAND,OFF_HAND,HEAD,CHEST,LEGS,FEET,ANY} | - 'isusingcustomitem(?player, blood-blade, 1, HAND)' |
 | isexperienceat | Will check if the player has a certain amount of experience | ?player\|?entity {amount} {=,>,<} | - 'isexperienceat(?player, 1000, =)' |
 | ishealthpercentat | Will check if the player has a certain percent of health | ?player\|?entity {percent} {=,>,<} | - 'ishealthpercentat(?player, 100, =)' |
+| haspotioneffect | Will check if the entity has the potion effect | ?player\|?entity {[effect type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html#field-detail)} {level requirement} {=,>,<} | - 'haspotioneffect(?player, 0, >)' |
+| isburning | Will check if the target is on fire | ?player\|?entity | - 'isburning(?player)' |
 
 # List of Native Dependent Conditions
 
