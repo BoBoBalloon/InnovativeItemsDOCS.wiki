@@ -97,7 +97,7 @@ blood-blade:
       GENERIC_MOVEMENT_SPEED: 50
 ```
 
-This example would make it so when a player was holding the blood blade in their main hand, the base value of their max health would increase by 520 (because the *ALL* field is in addition to, not in place of) and the base value of their movement speed would increase by 50. A list of MOST valid equipment slots can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html) (keep in mind that *ALL* is also a valid option, it just does not appear on the provided list). A list of valid attributes, can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html)
+This example would make it so when a player was holding the blood blade in their main hand, the base value of their max health would increase by 520 (because the *ALL* field is in addition to, not in place of) and the base value of their movement speed would increase by 50. A list of MOST valid equipment slots can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html) (keep in mind that *ALL* is also a valid option, it just does not appear on the provided list). A list of valid attributes can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html). Due to the limit of an 8-bit integer, the maximum attributes that can be applied to an item without risking overflow is 256, keep in mind that each attribute put under the ALL section is considered as five separate attributes.
 
 # Custom Model Data
 
