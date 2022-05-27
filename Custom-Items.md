@@ -247,7 +247,39 @@ blood-blade:
       GENERIC_MOVEMENT_SPEED: 50
 ```
 
-In this example with the blood-blade item, the wearable field would have no affect. This is because the material _DIAMOND_SWORD_ is not a material that can be worn by a player. But if the material was _DIAMOND_HELMET_, this would prevent it from being worn on the player's head, except when the player is in creative mode. This field is set to true by default.
+In this example with the blood-blade item, the wearable field would have no effect. This is because the material _DIAMOND_SWORD_ is not a material that can be worn by a player. But if the material was _DIAMOND_HELMET_, this would prevent it from being worn on the player's head, except when the player is in creative mode. This field is set to true by default.
+
+# Custom Durability
+
+There may be an item you create that would be quite strong, so you would like to restrict its usage. In this case, you can set the maximum durability of any item you want, it may be higher or lower than the original, but not less than one.
+
+```
+blood-blade:
+  material: 'DIAMOND_SWORD'
+  display-name: '&4&lBlood Blade'
+  custom-model-data: 987
+  unbreakable: true
+  placeable: false
+  soulbound: true
+  max-durability: 10 #LOOK HERE!
+  lore:
+    - ''
+    - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
+    - '&7&oLegend says that it was from a paper cut'
+  enchantments:
+    DAMAGE_ALL: 150
+  flags:
+    - 'HIDE_ENCHANTS'
+    - 'HIDE_ATTRIBUTES'
+  attributes:
+    ANY:
+      GENERIC_MAX_HEALTH: 20
+    HAND:
+      GENERIC_MAX_HEALTH: 500
+      GENERIC_MOVEMENT_SPEED: 50
+```
+
+In this example, the **blood-blade** item, would be able to be used ten times before the item is destroyed.
 
 # Ability
 
