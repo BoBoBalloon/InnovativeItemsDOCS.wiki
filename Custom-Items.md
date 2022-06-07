@@ -281,9 +281,9 @@ blood-blade:
 
 In this example, the **blood-blade** item, would be able to be used ten times before the item is destroyed.
 
-# Should Update ([Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector))
+# Update Item ([Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector))
 
-The [Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector) is a very unique system that boasts one of the most powerful features this plugin has to offer, consistency. Of course, this does come with drawbacks, for example, if you were to enchant an item, the garbage collector would not be able to differentiate a change a player made, and a change you made in your configuration files, as a result, the item defender system was born. If you wish for your players to modify enchantments or any other item data for a custom item, you can disable the garbage collectors update feature for a specific item instead of disabling it completely.
+The [Garbage Collector](https://github.com/BoBoBalloon/InnovativeItemsDOCS/wiki/Garbage-Collector) is a very unique system that boasts one of the most powerful features this plugin has to offer, consistency. Of course, this does come with drawbacks, for example, if you were to enchant an item, the garbage collector would not be able to differentiate a change a player made and a change you made in your configuration files. If you wish for your players to modify enchantments or any other item data for a custom item, you can disable the garbage collectors update feature for a specific item instead of disabling it completely for all items.
 
 ```
 blood-blade:
@@ -294,7 +294,7 @@ blood-blade:
   placeable: false
   soulbound: true
   max-durability: 10
-  should-update: false # LOOK HERE!
+  update-item: false # LOOK HERE!
   lore:
     - ''
     - '&7&oA blade made of the blood of the &4&ogod of war&7&o...'
@@ -312,7 +312,7 @@ blood-blade:
       GENERIC_MOVEMENT_SPEED: 50
 ```
 
-This comes with the obvious drawback that changes to this item would not be reflected in older versions of the item in the game, but this is an efficient way of allowing players to treat custom items as more traditional items. If the **should-update** field is not provided, this value will be set to _true_ by default.
+This comes with the obvious drawback that changes to this item would not be reflected in older versions of the item in the game, but this is an efficient way of allowing players to treat custom items as more traditional items. If the **update-item** field is not provided, this value will be set to _true_ by default.
 
 # Ability
 
