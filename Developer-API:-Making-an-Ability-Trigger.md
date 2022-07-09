@@ -61,7 +61,7 @@ public AbilityTrigger(@NotNull String identifier, @Nullable String regex, @NotNu
 Let's break each parameter down:
 
 * identifier - the identifier of the ability trigger, used for internal references and error messages, will be used for parsing if the regex parameter is null (identifier's must only use normal characters with the exception of "-", numbers and other characters are not allowed in the identifier)
-* regex - a nullable regular expression that will be used to parse your ability trigger, it will take priory over the identifier
+* regex - a nullable regular expression that will be used to parse your ability trigger, it will take priority over the identifier
 * eventClass - the class of the type T
 * contextClass - the class of the type S
 * iterator - a functional interface used to inform the api how to iterate over multiple items and convert them to their custom item equivalent (will be explained in more detail later in the tutorial) 
