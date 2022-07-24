@@ -46,7 +46,7 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | --- | --- | --- | --- |
 | delay | Delays the rest of unexecuted keywords by a set amount | {delay in ticks} | - 'delay(20)' |
 | ability | Executes another ability *with a trigger that has at least the same targeters* | {ability name} | - 'ability(test-ability)' |
-| randomability | Executes a random ability from the list *with a trigger that has at least the same targeters* (separated by semicolons) | {ability name;ability name} | - 'randomability(test-ability;testing-2)' |
+| randomability | Executes a random ability from the list *with a trigger that has at least the same targeters* (unlimited arguments) | {ability name 1} {ability name 2} {ability name 3} {ability name x} | - 'randomability(test-ability, testing-2)' |
 | command | Executes a command from console (replaces player targeter with player name and entity targeter with entity UUID or player name) | {command} | - 'command(tp ?player 5 10 2)' |
 | damage | Damages the targeted entity by a set amount | ?player\|?entity {amount of damage} | - 'damage(?player, 5)' |
 | heal | Heals the targeted entity by a set amount | ?player\|?entity {amount of healing} | - 'heal(?player, 5)' |
