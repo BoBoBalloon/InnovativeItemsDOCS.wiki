@@ -35,7 +35,7 @@ blood-blade:
       GENERIC_MAX_HEALTH: 500
       GENERIC_MOVEMENT_SPEED: 50
   recipes: # LOOK HERE
-    shaped:
+    ThisRecipeNameCouldBeAnything:
       type: 'SHAPED'
       keys:
         - '~S:STICK'
@@ -49,7 +49,7 @@ blood-block:
   material: 'REDSTONE_BLOCK'
   display-name: '&rBlood Block'
   recipes: # LOOK HERE
-    shaped:
+    ThisRecipeNameCouldBeAnything:
       type: 'SHAPED'
       keys:
         - '~R:REDSTONE_BLOCK'
