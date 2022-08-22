@@ -86,3 +86,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | modifydurability | Changes the durability of an item in the specified slot | ?player\|?entity {amount} {HAND,OFFHAND,HEAD,CHEST,LEGS,FEET,ALL} {should set durability or add} | - 'modifydurability(?player, -1, HAND, false)' |
 | jsonmessage | Sends a json message to the player | ?player\|?entity {[message with color codes](https://minecraft.tools/en/color-code.php)} {[text hover message with color codes](https://minecraft.tools/en/color-code.php) or **null** for no hover message} {[click action](https://javadoc.io/doc/net.md-5/bungeecord-chat/latest/net/md_5/bungee/api/chat/ClickEvent.Action.html)} {action value, for example, the command you want to run} | - 'jsonmessage(?player, &d&l&oRunic Realms, null, OPEN_URL, https://runicrealms.com/)' |
 | gills | Changes amount of time left until a player starts to drown | ?player\|?entity {ticks} | - 'gills(?player, 20)' |
+| setyaw | Sets the yaw of the player | ?player\|?entity {yaw value} | - 'setyaw(?player, 90)' |
+| setpitch | Sets the pitch of the player | ?player\|?entity {pitch value} | - 'setpitch(?player, 90)' |
