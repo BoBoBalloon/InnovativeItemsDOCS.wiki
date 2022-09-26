@@ -65,6 +65,7 @@ If a condition can take more than one targeter inside of an argument, they will 
 | haspotioneffect | Will check if the entity has the potion effect | ?player\|?entity {[effect type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html#field-detail)} {level requirement} {=,>,<} | - 'haspotioneffect(?player, 0, >)' |
 | isburning | Will check if the target is on fire | ?player\|?entity | - 'isburning(?player)' |
 | iscoordinate | Will check if the specified coordinate is at the expected amount  | ?player\|?entity {x,y,z} {=,>,<} {value} | - 'iscoordinate(?player, y, >, 100)' |
+| hascoreboardtag | Will check if the specified entity has a persistent scoreboard tag of the tag provided | ?player\|?entity {tag name} | - 'hascoreboardtag(?player, has_eaten_apple)' |
 
 # List of Native Dependent Conditions
 
