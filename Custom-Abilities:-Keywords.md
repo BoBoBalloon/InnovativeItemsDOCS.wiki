@@ -88,3 +88,5 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | gills | Changes amount of time left until a player starts to drown | ?player\|?entity {ticks} | - 'gills(?player, 20)' |
 | setyaw | Sets the yaw of the player | ?player\|?entity {yaw value} | - 'setyaw(?player, 90)' |
 | setpitch | Sets the pitch of the player | ?player\|?entity {pitch value} | - 'setpitch(?player, 90)' |
+| addscoreboardtag | Adds a persistent scoreboard tag on the target entity | ?player\|?entity {tag name} | - 'addscoreboardtag(?player, has_eaten_apple)' |
+| removescoreboardtag | Removes a persistent scoreboard tag on the target entity | ?player\|?entity {tag name} | - 'removescoreboardtag(?player, has_eaten_apple)' | 
