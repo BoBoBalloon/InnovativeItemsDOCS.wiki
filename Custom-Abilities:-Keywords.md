@@ -90,3 +90,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | setpitch | Sets the pitch of the player | ?player\|?entity {pitch value} | - 'setpitch(?player, 90)' |
 | addscoreboardtag | Adds a persistent scoreboard tag on the target entity | ?player\|?entity {tag name} | - 'addscoreboardtag(?player, has_eaten_apple)' |
 | removescoreboardtag | Removes a persistent scoreboard tag on the target entity | ?player\|?entity {tag name} | - 'removescoreboardtag(?player, has_eaten_apple)' | 
+| setinvulnerable | Gives the specified entity invulnerability for the provided amount of time | ?player\|?entity {time in ticks} | - 'setinvulnerable(?player, 20)' |
