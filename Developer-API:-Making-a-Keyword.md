@@ -36,7 +36,7 @@ public class SuicideKeyword extends Keyword {
 
 Let's first talk about the constructor. The keyword constructor has two arguments. The first is a string. The second is a "ExpectedArguments" vararg.
 
-The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents all expected arguments to be provided in the configuration file. All arguments provided must implement the functional interface of "ExpectedArguments". There are currently four implemantations that can be used but it is possible to add your own implementations.
+The string is the identifier of the keyword. This is how it is identified in the configuration files and how it is retrieved from the cache. Because of that, it must be unique and no other keyword that is already registered can share that name. The second argument represents all expected arguments to be provided in the configuration file. All arguments provided must implement the functional interface of "ExpectedArguments". There are currently five implemantations that can be used but it is possible to add your own implementations.
 
 ```
 ExpectedArguments: a functional interface used to allow any developer to parse the provided string in the configuration file to any object they like
