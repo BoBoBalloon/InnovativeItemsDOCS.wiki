@@ -66,6 +66,7 @@ If a condition can take more than one targeter inside of an argument, they will 
 | isburning | Will check if the target is on fire | ?player\|?entity | - 'isburning(?player)' |
 | iscoordinate | Will check if the specified coordinate is at the expected amount  | ?player\|?entity {x,y,z} {=,>,<} {value} | - 'iscoordinate(?player, y, >, 100)' |
 | hascoreboardtag | Will check if the specified entity has a persistent scoreboard tag of the tag provided | ?player\|?entity {tag name} | - 'hascoreboardtag(?player, has_eaten_apple)' |
+| chance | A condition that will allow the ability to execute a specific percent of the time | {number between 1-99 that represents the percent chance of the condition being true} | - 'chance(50)' |
 
 # List of Native Dependent Conditions
 
