@@ -23,9 +23,9 @@ First, make a new plugin just as you normally would and add Innovative Items to 
 After that, add a hard depend to the Innovative Items plugin in the plugin.yml like so:
 
 ```
-name: (name of plugin here)
-version: (version of plugin here)
-main: (fully-qualified class name of main class here)
+name: (name of your plugin here)
+version: (version of your plugin here)
+main: (fully-qualified class name of your main class here)
 api-version: (minecraft version here)
 depend: [InnovativeItems]
 ```
