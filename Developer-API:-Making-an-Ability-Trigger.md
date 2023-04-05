@@ -108,7 +108,7 @@ public RuntimeContext trigger(@NotNull EntityPickupItemEvent event, @NotNull Cus
 
 # Make a new Ability Trigger: All Together
 
-We have already cover all the basic elements of an ability trigger, the final product is below:
+We have already covered all the basic elements of an ability trigger, the final product is below:
 
 ```
 public class PickupItemTrigger extends AbilityTrigger<EntityPickupItemEvent, RuntimeContext> {
