@@ -92,3 +92,4 @@ If a keyword can take more than one targeter inside of an argument, they will be
 | removescoreboardtag | Removes a persistent scoreboard tag on the target entity | ?player\|?entity {tag name} | - 'removescoreboardtag(?player, has_eaten_apple)' | 
 | setinvulnerable | Gives the specified entity invulnerability for the provided amount of time | ?player\|?entity {time in ticks} | - 'setinvulnerable(?player, 20)' |
 | loop | Repeatedly executes another ability *with a trigger that has at least the same targeters* a set number of times | {ability name} {number of repeats, must be >0} | - 'loop(test-ability, 2)' |
+| nearby | Executes an ability for each nearby entity within the given radius around the origin (the ?entity targeter can be used) | ?player\|?entity\|?block {radius} {ability name} | - 'nearby(?player, 10, test-ability)' |
