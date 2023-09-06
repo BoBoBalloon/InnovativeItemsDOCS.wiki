@@ -95,6 +95,7 @@ public class IsGamemodeEqualToCondition extends Condition {
     public boolean isAsync() {
         return true;
     }
+}
 ```
 
 # Registering The Condition
