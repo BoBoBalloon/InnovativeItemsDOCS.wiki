@@ -68,6 +68,7 @@ If a condition can take more than one targeter inside of an argument, they will 
 | hascoreboardtag | Will check if the specified entity has a persistent scoreboard tag of the tag provided | ?player\|?entity {tag name} | - 'hascoreboardtag(?player, has_eaten_apple)' |
 | chance | A condition that will allow the ability to execute a specific percent of the time | {number between 1-99 that represents the percent chance of the condition being true} | - 'chance(50)' |
 | haslineofsight | A condition that checks if the player can see the targeted entity | ?entity {max distance from player in blocks} | - 'haslineofsight(?entity, 30)' |
+| islooking | Will check if the provided entity is looking | ?player\|?entity {UP,DOWN} | - 'islooking(?player, UP)' |
 
 # List of Native Dependent Conditions
 
